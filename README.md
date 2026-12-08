@@ -1,8 +1,12 @@
 # AI Data Analyst
+[**Try the Live Demo**](https://keith-ai-data-analyst.streamlit.app/)
+
+Explore the application using synthetic sales data.
+No installation or API credentials required.
 
 Upload a CSV or XLSX dataset, ask a business question in plain English, and get a validated, read-only SQL query, an interactive chart, and a short business interpretation grounded in the returned numbers.
 
-**Release v1.0.0.** The default mode is offline mock mode. Mock mode is verified by automated tests. The live OpenAI integration is implemented but **not verified against the live API** (see [Status](#status-and-verification)).
+**Release v1.0.0.** The default mode is offline mock mode. Mock mode is verified by automated tests. The live OpenAI integration is implemented. (see [Status](#status-and-verification)).
 
 ## Business problem and solution
 
