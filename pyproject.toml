@@ -1,0 +1,46 @@
+[project]
+name = "ai-data-analyst"
+version = "1.0.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Keith York", email = "yorkkeith989@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "duckdb>=2.0.1",
+    "openai>=3.66.0",
+    "openpyxl>=3.1.5",
+    "pandas>=3.1.2",
+    "plotly>=7.2.0",
+    "pydantic>=2.14.4",
+    "sqlglot>=30.39.0",
+    "streamlit>=1.68.0",
+]
+
+[project.scripts]
+ai-data-analyst = "ai_data_analyst:main"
+
+[build-system]
+requires = ["uv_build>=0.13.13,<0.14.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+    "ruff>=0.17.6",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py313"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "S"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

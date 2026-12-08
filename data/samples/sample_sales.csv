@@ -1,0 +1,1001 @@
+Order ID,Order date,Customer,Region,Product category,Product,Quantity,Unit price,Revenue,Cost,Profit
+ORD-00001,2024-01-01,Thistle Commons,East,Office Supplies,Ironclad Binder Set,17,16.2,275.4,126.68,148.72
+ORD-00002,2024-01-02,Quarry Hill Traders,Central,Electronics,Nova Tablet 10,14,329.0,4606.0,2855.72,1750.28
+ORD-00003,2024-01-02,Riverbend Provisions,West,Office Supplies,Quill Notebook Pack,17,12.75,216.75,95.37,121.38
+ORD-00004,2024-01-03,Juniper & Vale,East,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00005,2024-01-04,Ironwood Hardware,Central,Electronics,Orbit Smart Plug,15,24.99,374.85,153.69,221.16
+ORD-00006,2024-01-05,Orchid Bay Imports,East,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00007,2024-01-05,Quarry Hill Traders,North,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00008,2024-01-05,Keystone Works,South,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00009,2024-01-06,Riverbend Provisions,South,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00010,2024-01-07,Northstar Depot,South,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00011,2024-01-08,Granite Peak Stores,East,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00012,2024-01-09,Riverbend Provisions,East,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00013,2024-01-09,Thistle Commons,South,Office Supplies,Ironclad Binder Set,19,16.2,307.8,141.59,166.21
+ORD-00014,2024-01-13,Northstar Depot,West,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00015,2024-01-14,Cedar Point Retail,North,Furniture,Harbor Standing Desk,1,549.0,549.0,318.42,230.58
+ORD-00016,2024-01-15,Riverbend Provisions,South,Electronics,Orbit Smart Plug,10,24.99,249.9,102.46,147.44
+ORD-00017,2024-01-17,Granite Peak Stores,Central,Electronics,Orbit Smart Plug,11,24.99,274.89,112.7,162.19
+ORD-00018,2024-01-18,Meadowlark Mercantile,North,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00019,2024-01-20,Meadowlark Mercantile,East,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00020,2024-01-21,Meadowlark Mercantile,West,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00021,2024-01-22,Silverleaf Outfitters,Central,Electronics,Pulse Wireless Headset,11,89.5,984.5,472.56,511.94
+ORD-00022,2024-01-22,Bluebird Outfitters,East,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00023,2024-01-23,Meadowlark Mercantile,East,Furniture,Lumen Task Chair,10,219.0,2190.0,1204.5,985.5
+ORD-00024,2024-01-23,Meadowlark Mercantile,East,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00025,2024-01-23,Evergreen Market Co,Central,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00026,2024-01-24,Juniper & Vale,West,Furniture,Harbor Standing Desk,1,549.0,549.0,318.42,230.58
+ORD-00027,2024-01-24,Keystone Works,North,Electronics,Nova Tablet 10,4,329.0,1316.0,815.92,500.08
+ORD-00028,2024-01-25,Granite Peak Stores,West,Furniture,Harbor Standing Desk,8,549.0,4392.0,2547.36,1844.64
+ORD-00029,2024-01-25,Orchid Bay Imports,East,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00030,2024-01-26,Ironwood Hardware,South,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00031,2024-01-26,Bluebird Outfitters,South,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00032,2024-01-26,Pinecrest Supply,North,Electronics,Orbit Smart Plug,12,24.99,299.88,122.95,176.93
+ORD-00033,2024-01-26,Meadowlark Mercantile,South,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00034,2024-01-27,Cedar Point Retail,South,Apparel,Trailhead Rain Jacket,9,118.0,1062.0,531.0,531.0
+ORD-00035,2024-01-27,Foxglove Trading,West,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00036,2024-01-27,Granite Peak Stores,South,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00037,2024-01-28,Orchid Bay Imports,South,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00038,2024-01-30,Foxglove Trading,East,Apparel,Trailhead Rain Jacket,9,118.0,1062.0,531.0,531.0
+ORD-00039,2024-01-30,Evergreen Market Co,West,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00040,2024-01-31,Ironwood Hardware,West,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00041,2024-02-01,Harbor Lane Ltd,South,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00042,2024-02-01,Evergreen Market Co,Central,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00043,2024-02-02,Aster Field Supply,North,Apparel,Trailhead Rain Jacket,14,118.0,1652.0,826.0,826.0
+ORD-00044,2024-02-03,Orchid Bay Imports,North,Electronics,Nova Tablet 10,8,329.0,2632.0,1631.84,1000.16
+ORD-00045,2024-02-03,Lumen Street Shop,West,Furniture,Harbor Standing Desk,18,549.0,9882.0,5731.56,4150.44
+ORD-00046,2024-02-04,Orchid Bay Imports,Central,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00047,2024-02-05,Evergreen Market Co,North,Apparel,Meadow Canvas Tote,15,34.0,510.0,239.7,270.3
+ORD-00048,2024-02-06,Silverleaf Outfitters,Central,Office Supplies,Quill Notebook Pack,13,12.75,165.75,72.93,92.82
+ORD-00049,2024-02-06,Riverbend Provisions,Central,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00050,2024-02-08,Foxglove Trading,East,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00051,2024-02-10,Northstar Depot,East,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00052,2024-02-10,Harbor Lane Ltd,West,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00053,2024-02-10,Bluebird Outfitters,West,Furniture,Lumen Task Chair,7,219.0,1533.0,843.15,689.85
+ORD-00054,2024-02-11,Northstar Depot,East,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00055,2024-02-12,Juniper & Vale,East,Office Supplies,Quill Notebook Pack,5,12.75,63.75,28.05,35.7
+ORD-00056,2024-02-13,Harbor Lane Ltd,South,Electronics,Pulse Wireless Headset,17,89.5,1521.5,730.32,791.18
+ORD-00057,2024-02-14,Quarry Hill Traders,East,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00058,2024-02-15,Silverleaf Outfitters,West,Electronics,Orbit Smart Plug,20,24.99,499.8,204.92,294.88
+ORD-00059,2024-02-15,Aster Field Supply,South,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00060,2024-02-16,Bluebird Outfitters,East,Electronics,Pulse Wireless Headset,5,89.5,447.5,214.8,232.7
+ORD-00061,2024-02-16,Harbor Lane Ltd,West,Office Supplies,Ironclad Binder Set,10,16.2,162.0,74.52,87.48
+ORD-00062,2024-02-16,Bluebird Outfitters,South,Office Supplies,Ironclad Binder Set,2,16.2,32.4,14.9,17.5
+ORD-00063,2024-02-16,Silverleaf Outfitters,South,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00064,2024-02-17,Silverleaf Outfitters,North,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00065,2024-02-18,Keystone Works,East,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00066,2024-02-19,Driftwood Goods,West,Apparel,Meadow Canvas Tote,1,34.0,34.0,15.98,18.02
+ORD-00067,2024-02-20,Foxglove Trading,Central,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00068,2024-02-23,Keystone Works,North,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00069,2024-02-24,Driftwood Goods,East,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00070,2024-02-24,Silverleaf Outfitters,Central,Electronics,Pulse Wireless Headset,16,89.5,1432.0,687.36,744.64
+ORD-00071,2024-02-25,Riverbend Provisions,East,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00072,2024-02-29,Riverbend Provisions,West,Office Supplies,Summit Gel Pens,19,8.4,159.6,62.24,97.36
+ORD-00073,2024-02-29,Harbor Lane Ltd,North,Office Supplies,Quill Notebook Pack,8,12.75,102.0,44.88,57.12
+ORD-00074,2024-03-01,Silverleaf Outfitters,East,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00075,2024-03-03,Meadowlark Mercantile,East,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00076,2024-03-03,Keystone Works,North,Apparel,Trailhead Rain Jacket,18,118.0,2124.0,1062.0,1062.0
+ORD-00077,2024-03-03,Meadowlark Mercantile,East,Apparel,Meadow Canvas Tote,12,34.0,408.0,191.76,216.24
+ORD-00078,2024-03-03,Pinecrest Supply,West,Office Supplies,Summit Gel Pens,1,8.4,8.4,3.28,5.12
+ORD-00079,2024-03-03,Meadowlark Mercantile,Central,Furniture,Harbor Standing Desk,18,549.0,9882.0,5731.56,4150.44
+ORD-00080,2024-03-04,Riverbend Provisions,Central,Apparel,Trailhead Rain Jacket,4,118.0,472.0,236.0,236.0
+ORD-00081,2024-03-04,Evergreen Market Co,North,Furniture,Lumen Task Chair,19,219.0,4161.0,2288.55,1872.45
+ORD-00082,2024-03-05,Riverbend Provisions,West,Office Supplies,Summit Gel Pens,12,8.4,100.8,39.31,61.49
+ORD-00083,2024-03-07,Bluebird Outfitters,East,Furniture,Lumen Task Chair,6,219.0,1314.0,722.7,591.3
+ORD-00084,2024-03-10,Harbor Lane Ltd,West,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00085,2024-03-10,Evergreen Market Co,North,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00086,2024-03-11,Riverbend Provisions,South,Electronics,Pulse Wireless Headset,16,89.5,1432.0,687.36,744.64
+ORD-00087,2024-03-11,Harbor Lane Ltd,East,Electronics,Orbit Smart Plug,12,24.99,299.88,122.95,176.93
+ORD-00088,2024-03-11,Orchid Bay Imports,East,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00089,2024-03-12,Ironwood Hardware,East,Furniture,Cedar Bookshelf,9,139.0,1251.0,650.52,600.48
+ORD-00090,2024-03-13,Quarry Hill Traders,North,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00091,2024-03-13,Silverleaf Outfitters,South,Furniture,Lumen Task Chair,18,219.0,3942.0,2168.1,1773.9
+ORD-00092,2024-03-14,Bluebird Outfitters,South,Furniture,Lumen Task Chair,5,219.0,1095.0,602.25,492.75
+ORD-00093,2024-03-14,Meadowlark Mercantile,North,Office Supplies,Ironclad Binder Set,12,16.2,194.4,89.42,104.98
+ORD-00094,2024-03-15,Orchid Bay Imports,West,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00095,2024-03-15,Bluebird Outfitters,South,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00096,2024-03-16,Bluebird Outfitters,East,Electronics,Orbit Smart Plug,15,24.99,374.85,153.69,221.16
+ORD-00097,2024-03-16,Bluebird Outfitters,South,Electronics,Nova Tablet 10,3,329.0,987.0,611.94,375.06
+ORD-00098,2024-03-17,Pinecrest Supply,East,Office Supplies,Quill Notebook Pack,5,12.75,63.75,28.05,35.7
+ORD-00099,2024-03-17,Meadowlark Mercantile,East,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00100,2024-03-17,Silverleaf Outfitters,Central,Apparel,Meadow Canvas Tote,13,34.0,442.0,207.74,234.26
+ORD-00101,2024-03-17,Aster Field Supply,North,Apparel,Trailhead Rain Jacket,9,118.0,1062.0,531.0,531.0
+ORD-00102,2024-03-18,Orchid Bay Imports,Central,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00103,2024-03-18,Evergreen Market Co,Central,Electronics,Nova Tablet 10,4,329.0,1316.0,815.92,500.08
+ORD-00104,2024-03-18,Cedar Point Retail,West,Office Supplies,Quill Notebook Pack,15,12.75,191.25,84.15,107.1
+ORD-00105,2024-03-19,Cedar Point Retail,Central,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00106,2024-03-19,Silverleaf Outfitters,South,Furniture,Cedar Bookshelf,15,139.0,2085.0,1084.2,1000.8
+ORD-00107,2024-03-19,Juniper & Vale,South,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00108,2024-03-20,Juniper & Vale,North,Electronics,Orbit Smart Plug,5,24.99,124.95,51.23,73.72
+ORD-00109,2024-03-20,Evergreen Market Co,Central,Furniture,Harbor Standing Desk,16,549.0,8784.0,5094.72,3689.28
+ORD-00110,2024-03-21,Meadowlark Mercantile,East,Office Supplies,Quill Notebook Pack,17,12.75,216.75,95.37,121.38
+ORD-00111,2024-03-21,Lumen Street Shop,West,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00112,2024-03-21,Lumen Street Shop,West,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00113,2024-03-21,Northstar Depot,South,Electronics,Nova Tablet 10,14,329.0,4606.0,2855.72,1750.28
+ORD-00114,2024-03-24,Northstar Depot,Central,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00115,2024-03-24,Pinecrest Supply,North,Office Supplies,Quill Notebook Pack,9,12.75,114.75,50.49,64.26
+ORD-00116,2024-03-24,Lumen Street Shop,South,Furniture,Harbor Standing Desk,13,549.0,7137.0,4139.46,2997.54
+ORD-00117,2024-03-24,Bluebird Outfitters,Central,Electronics,Nova Tablet 10,1,329.0,329.0,203.98,125.02
+ORD-00118,2024-03-24,Pinecrest Supply,North,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00119,2024-03-25,Riverbend Provisions,Central,Office Supplies,Quill Notebook Pack,13,12.75,165.75,72.93,92.82
+ORD-00120,2024-03-28,Cedar Point Retail,West,Electronics,Pulse Wireless Headset,3,89.5,268.5,128.88,139.62
+ORD-00121,2024-03-28,Driftwood Goods,South,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00122,2024-03-29,Cedar Point Retail,East,Electronics,Orbit Smart Plug,20,24.99,499.8,204.92,294.88
+ORD-00123,2024-03-29,Riverbend Provisions,West,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00124,2024-03-30,Foxglove Trading,West,Electronics,Pulse Wireless Headset,5,89.5,447.5,214.8,232.7
+ORD-00125,2024-03-30,Orchid Bay Imports,North,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00126,2024-03-30,Ironwood Hardware,West,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00127,2024-04-01,Lumen Street Shop,Central,Electronics,Pulse Wireless Headset,1,89.5,89.5,42.96,46.54
+ORD-00128,2024-04-03,Pinecrest Supply,East,Office Supplies,Quill Notebook Pack,16,12.75,204.0,89.76,114.24
+ORD-00129,2024-04-03,Quarry Hill Traders,South,Electronics,Orbit Smart Plug,1,24.99,24.99,10.25,14.74
+ORD-00130,2024-04-03,Quarry Hill Traders,West,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00131,2024-04-05,Harbor Lane Ltd,North,Office Supplies,Ironclad Binder Set,14,16.2,226.8,104.33,122.47
+ORD-00132,2024-04-05,Northstar Depot,Central,Apparel,Meadow Canvas Tote,17,34.0,578.0,271.66,306.34
+ORD-00133,2024-04-05,Lumen Street Shop,East,Electronics,Orbit Smart Plug,9,24.99,224.91,92.21,132.7
+ORD-00134,2024-04-05,Bluebird Outfitters,South,Electronics,Orbit Smart Plug,9,24.99,224.91,92.21,132.7
+ORD-00135,2024-04-05,Lumen Street Shop,East,Apparel,Trailhead Rain Jacket,9,118.0,1062.0,531.0,531.0
+ORD-00136,2024-04-06,Driftwood Goods,West,Office Supplies,Quill Notebook Pack,7,12.75,89.25,39.27,49.98
+ORD-00137,2024-04-07,Quarry Hill Traders,South,Electronics,Pulse Wireless Headset,19,89.5,1700.5,816.24,884.26
+ORD-00138,2024-04-07,Bluebird Outfitters,North,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00139,2024-04-08,Foxglove Trading,Central,Office Supplies,Ironclad Binder Set,3,16.2,48.6,22.36,26.24
+ORD-00140,2024-04-09,Harbor Lane Ltd,Central,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00141,2024-04-09,Harbor Lane Ltd,North,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00142,2024-04-10,Northstar Depot,South,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00143,2024-04-11,Granite Peak Stores,South,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00144,2024-04-11,Keystone Works,South,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00145,2024-04-12,Driftwood Goods,Central,Apparel,Trailhead Rain Jacket,19,118.0,2242.0,1121.0,1121.0
+ORD-00146,2024-04-12,Juniper & Vale,Central,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00147,2024-04-14,Riverbend Provisions,North,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00148,2024-04-14,Cedar Point Retail,West,Furniture,Harbor Standing Desk,11,549.0,6039.0,3502.62,2536.38
+ORD-00149,2024-04-14,Evergreen Market Co,North,Electronics,Pulse Wireless Headset,15,89.5,1342.5,644.4,698.1
+ORD-00150,2024-04-15,Aster Field Supply,Central,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00151,2024-04-15,Keystone Works,North,Electronics,Nova Tablet 10,15,329.0,4935.0,3059.7,1875.3
+ORD-00152,2024-04-15,Cedar Point Retail,East,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00153,2024-04-18,Juniper & Vale,Central,Electronics,Orbit Smart Plug,17,24.99,424.83,174.18,250.65
+ORD-00154,2024-04-18,Aster Field Supply,North,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00155,2024-04-20,Northstar Depot,South,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00156,2024-04-21,Thistle Commons,West,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00157,2024-04-21,Orchid Bay Imports,Central,Office Supplies,Ironclad Binder Set,19,16.2,307.8,141.59,166.21
+ORD-00158,2024-04-21,Harbor Lane Ltd,East,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00159,2024-04-22,Evergreen Market Co,South,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00160,2024-04-24,Juniper & Vale,West,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00161,2024-04-24,Lumen Street Shop,East,Office Supplies,Summit Gel Pens,1,8.4,8.4,3.28,5.12
+ORD-00162,2024-04-25,Bluebird Outfitters,West,Furniture,Lumen Task Chair,7,219.0,1533.0,843.15,689.85
+ORD-00163,2024-04-25,Silverleaf Outfitters,North,Office Supplies,Ironclad Binder Set,17,16.2,275.4,126.68,148.72
+ORD-00164,2024-04-25,Harbor Lane Ltd,West,Office Supplies,Summit Gel Pens,13,8.4,109.2,42.59,66.61
+ORD-00165,2024-04-25,Evergreen Market Co,North,Apparel,Meadow Canvas Tote,6,34.0,204.0,95.88,108.12
+ORD-00166,2024-04-26,Lumen Street Shop,West,Furniture,Harbor Standing Desk,17,549.0,9333.0,5413.14,3919.86
+ORD-00167,2024-04-27,Orchid Bay Imports,North,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00168,2024-04-27,Lumen Street Shop,West,Apparel,Meadow Canvas Tote,1,34.0,34.0,15.98,18.02
+ORD-00169,2024-05-01,Evergreen Market Co,North,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00170,2024-05-03,Harbor Lane Ltd,South,Office Supplies,Ironclad Binder Set,15,16.2,243.0,111.78,131.22
+ORD-00171,2024-05-03,Silverleaf Outfitters,North,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00172,2024-05-03,Northstar Depot,South,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00173,2024-05-04,Aster Field Supply,Central,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00174,2024-05-04,Bluebird Outfitters,South,Furniture,Harbor Standing Desk,10,549.0,5490.0,3184.2,2305.8
+ORD-00175,2024-05-04,Silverleaf Outfitters,Central,Furniture,Lumen Task Chair,10,219.0,2190.0,1204.5,985.5
+ORD-00176,2024-05-05,Evergreen Market Co,North,Office Supplies,Summit Gel Pens,7,8.4,58.8,22.93,35.87
+ORD-00177,2024-05-06,Riverbend Provisions,East,Office Supplies,Summit Gel Pens,13,8.4,109.2,42.59,66.61
+ORD-00178,2024-05-08,Keystone Works,North,Apparel,Trailhead Rain Jacket,3,118.0,354.0,177.0,177.0
+ORD-00179,2024-05-09,Northstar Depot,Central,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00180,2024-05-09,Ironwood Hardware,North,Electronics,Orbit Smart Plug,12,24.99,299.88,122.95,176.93
+ORD-00181,2024-05-11,Cedar Point Retail,East,Furniture,Harbor Standing Desk,15,549.0,8235.0,4776.3,3458.7
+ORD-00182,2024-05-13,Riverbend Provisions,North,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00183,2024-05-13,Lumen Street Shop,Central,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00184,2024-05-13,Keystone Works,South,Apparel,Trailhead Rain Jacket,7,118.0,826.0,413.0,413.0
+ORD-00185,2024-05-13,Foxglove Trading,Central,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00186,2024-05-14,Aster Field Supply,East,Electronics,Pulse Wireless Headset,1,89.5,89.5,42.96,46.54
+ORD-00187,2024-05-15,Quarry Hill Traders,West,Electronics,Nova Tablet 10,15,329.0,4935.0,3059.7,1875.3
+ORD-00188,2024-05-15,Meadowlark Mercantile,Central,Furniture,Cedar Bookshelf,11,139.0,1529.0,795.08,733.92
+ORD-00189,2024-05-16,Bluebird Outfitters,East,Apparel,Trailhead Rain Jacket,11,118.0,1298.0,649.0,649.0
+ORD-00190,2024-05-16,Lumen Street Shop,North,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00191,2024-05-16,Evergreen Market Co,North,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00192,2024-05-17,Ironwood Hardware,North,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00193,2024-05-18,Orchid Bay Imports,South,Apparel,Meadow Canvas Tote,14,34.0,476.0,223.72,252.28
+ORD-00194,2024-05-18,Cedar Point Retail,West,Office Supplies,Summit Gel Pens,6,8.4,50.4,19.66,30.74
+ORD-00195,2024-05-18,Northstar Depot,East,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00196,2024-05-18,Juniper & Vale,North,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00197,2024-05-18,Northstar Depot,North,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00198,2024-05-19,Granite Peak Stores,West,Electronics,Nova Tablet 10,16,329.0,5264.0,3263.68,2000.32
+ORD-00199,2024-05-19,Foxglove Trading,West,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00200,2024-05-20,Granite Peak Stores,East,Electronics,Nova Tablet 10,5,329.0,1645.0,1019.9,625.1
+ORD-00201,2024-05-21,Quarry Hill Traders,West,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00202,2024-05-21,Evergreen Market Co,South,Office Supplies,Ironclad Binder Set,3,16.2,48.6,22.36,26.24
+ORD-00203,2024-05-21,Ironwood Hardware,North,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00204,2024-05-22,Juniper & Vale,South,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00205,2024-05-23,Keystone Works,Central,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00206,2024-05-23,Cedar Point Retail,Central,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00207,2024-05-23,Harbor Lane Ltd,East,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00208,2024-05-23,Northstar Depot,North,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00209,2024-05-24,Driftwood Goods,North,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00210,2024-05-27,Juniper & Vale,West,Apparel,Trailhead Rain Jacket,8,118.0,944.0,472.0,472.0
+ORD-00211,2024-05-27,Keystone Works,East,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00212,2024-05-29,Bluebird Outfitters,East,Furniture,Lumen Task Chair,9,219.0,1971.0,1084.05,886.95
+ORD-00213,2024-05-30,Driftwood Goods,West,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00214,2024-05-31,Aster Field Supply,North,Office Supplies,Quill Notebook Pack,8,12.75,102.0,44.88,57.12
+ORD-00215,2024-06-01,Cedar Point Retail,Central,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00216,2024-06-01,Riverbend Provisions,Central,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00217,2024-06-02,Keystone Works,North,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00218,2024-06-02,Evergreen Market Co,Central,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00219,2024-06-03,Orchid Bay Imports,North,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00220,2024-06-04,Evergreen Market Co,Central,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00221,2024-06-05,Lumen Street Shop,South,Apparel,Trailhead Rain Jacket,7,118.0,826.0,413.0,413.0
+ORD-00222,2024-06-05,Harbor Lane Ltd,South,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00223,2024-06-06,Orchid Bay Imports,East,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00224,2024-06-06,Meadowlark Mercantile,South,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86
+ORD-00225,2024-06-07,Northstar Depot,North,Office Supplies,Quill Notebook Pack,19,12.75,242.25,106.59,135.66
+ORD-00226,2024-06-08,Ironwood Hardware,East,Electronics,Pulse Wireless Headset,18,89.5,1611.0,773.28,837.72
+ORD-00227,2024-06-08,Foxglove Trading,Central,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00228,2024-06-09,Harbor Lane Ltd,South,Furniture,Lumen Task Chair,3,219.0,657.0,361.35,295.65
+ORD-00229,2024-06-09,Aster Field Supply,West,Office Supplies,Ironclad Binder Set,3,16.2,48.6,22.36,26.24
+ORD-00230,2024-06-12,Keystone Works,Central,Office Supplies,Quill Notebook Pack,8,12.75,102.0,44.88,57.12
+ORD-00231,2024-06-12,Pinecrest Supply,Central,Furniture,Cedar Bookshelf,7,139.0,973.0,505.96,467.04
+ORD-00232,2024-06-12,Driftwood Goods,South,Apparel,Trailhead Rain Jacket,8,118.0,944.0,472.0,472.0
+ORD-00233,2024-06-13,Bluebird Outfitters,Central,Office Supplies,Quill Notebook Pack,10,12.75,127.5,56.1,71.4
+ORD-00234,2024-06-17,Ironwood Hardware,West,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00235,2024-06-18,Thistle Commons,South,Apparel,Meadow Canvas Tote,14,34.0,476.0,223.72,252.28
+ORD-00236,2024-06-18,Cedar Point Retail,West,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00237,2024-06-19,Northstar Depot,West,Electronics,Pulse Wireless Headset,8,89.5,716.0,343.68,372.32
+ORD-00238,2024-06-19,Lumen Street Shop,South,Office Supplies,Summit Gel Pens,19,8.4,159.6,62.24,97.36
+ORD-00239,2024-06-20,Thistle Commons,Central,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00240,2024-06-20,Cedar Point Retail,East,Furniture,Cedar Bookshelf,11,139.0,1529.0,795.08,733.92
+ORD-00241,2024-06-22,Evergreen Market Co,East,Apparel,Meadow Canvas Tote,13,34.0,442.0,207.74,234.26
+ORD-00242,2024-06-25,Lumen Street Shop,South,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00243,2024-06-26,Orchid Bay Imports,Central,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00244,2024-06-26,Granite Peak Stores,South,Apparel,Trailhead Rain Jacket,1,118.0,118.0,59.0,59.0
+ORD-00245,2024-06-26,Evergreen Market Co,North,Electronics,Orbit Smart Plug,19,24.99,474.81,194.67,280.14
+ORD-00246,2024-06-28,Pinecrest Supply,Central,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00247,2024-06-28,Pinecrest Supply,North,Office Supplies,Ironclad Binder Set,10,16.2,162.0,74.52,87.48
+ORD-00248,2024-06-29,Quarry Hill Traders,West,Office Supplies,Quill Notebook Pack,8,12.75,102.0,44.88,57.12
+ORD-00249,2024-06-29,Bluebird Outfitters,West,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00250,2024-06-30,Northstar Depot,North,Furniture,Harbor Standing Desk,6,549.0,3294.0,1910.52,1383.48
+ORD-00251,2024-07-02,Harbor Lane Ltd,Central,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00252,2024-07-04,Juniper & Vale,North,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00253,2024-07-04,Thistle Commons,West,Apparel,Trailhead Rain Jacket,15,118.0,1770.0,885.0,885.0
+ORD-00254,2024-07-04,Silverleaf Outfitters,North,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00255,2024-07-05,Thistle Commons,East,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00256,2024-07-06,Lumen Street Shop,South,Furniture,Lumen Task Chair,4,219.0,876.0,481.8,394.2
+ORD-00257,2024-07-07,Quarry Hill Traders,North,Office Supplies,Ironclad Binder Set,8,16.2,129.6,59.62,69.98
+ORD-00258,2024-07-09,Aster Field Supply,East,Apparel,Meadow Canvas Tote,9,34.0,306.0,143.82,162.18
+ORD-00259,2024-07-10,Pinecrest Supply,West,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00260,2024-07-10,Orchid Bay Imports,North,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00261,2024-07-10,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00262,2024-07-11,Quarry Hill Traders,East,Office Supplies,Quill Notebook Pack,2,12.75,25.5,11.22,14.28
+ORD-00263,2024-07-11,Silverleaf Outfitters,Central,Electronics,Nova Tablet 10,3,329.0,987.0,611.94,375.06
+ORD-00264,2024-07-11,Foxglove Trading,West,Office Supplies,Summit Gel Pens,12,8.4,100.8,39.31,61.49
+ORD-00265,2024-07-13,Driftwood Goods,West,Electronics,Nova Tablet 10,7,329.0,2303.0,1427.86,875.14
+ORD-00266,2024-07-14,Thistle Commons,Central,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00267,2024-07-14,Aster Field Supply,North,Furniture,Cedar Bookshelf,17,139.0,2363.0,1228.76,1134.24
+ORD-00268,2024-07-15,Granite Peak Stores,Central,Electronics,Pulse Wireless Headset,8,89.5,716.0,343.68,372.32
+ORD-00269,2024-07-15,Granite Peak Stores,West,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00270,2024-07-16,Keystone Works,North,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00271,2024-07-18,Meadowlark Mercantile,West,Apparel,Meadow Canvas Tote,19,34.0,646.0,303.62,342.38
+ORD-00272,2024-07-19,Riverbend Provisions,South,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00273,2024-07-19,Granite Peak Stores,North,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00274,2024-07-20,Riverbend Provisions,East,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86
+ORD-00275,2024-07-23,Quarry Hill Traders,South,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00276,2024-07-23,Lumen Street Shop,North,Electronics,Nova Tablet 10,18,329.0,5922.0,3671.64,2250.36
+ORD-00277,2024-07-23,Ironwood Hardware,South,Electronics,Nova Tablet 10,2,329.0,658.0,407.96,250.04
+ORD-00278,2024-07-24,Juniper & Vale,Central,Electronics,Nova Tablet 10,12,329.0,3948.0,2447.76,1500.24
+ORD-00279,2024-07-25,Bluebird Outfitters,South,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00280,2024-07-27,Evergreen Market Co,Central,Electronics,Pulse Wireless Headset,17,89.5,1521.5,730.32,791.18
+ORD-00281,2024-07-29,Ironwood Hardware,North,Electronics,Nova Tablet 10,7,329.0,2303.0,1427.86,875.14
+ORD-00282,2024-07-29,Aster Field Supply,East,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00283,2024-07-30,Northstar Depot,West,Office Supplies,Quill Notebook Pack,2,12.75,25.5,11.22,14.28
+ORD-00284,2024-07-30,Orchid Bay Imports,East,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00285,2024-08-01,Keystone Works,East,Furniture,Harbor Standing Desk,16,549.0,8784.0,5094.72,3689.28
+ORD-00286,2024-08-03,Harbor Lane Ltd,North,Electronics,Nova Tablet 10,12,329.0,3948.0,2447.76,1500.24
+ORD-00287,2024-08-03,Northstar Depot,Central,Furniture,Lumen Task Chair,10,219.0,2190.0,1204.5,985.5
+ORD-00288,2024-08-04,Pinecrest Supply,East,Furniture,Harbor Standing Desk,14,549.0,7686.0,4457.88,3228.12
+ORD-00289,2024-08-04,Granite Peak Stores,South,Electronics,Orbit Smart Plug,6,24.99,149.94,61.48,88.46
+ORD-00290,2024-08-05,Evergreen Market Co,West,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00291,2024-08-06,Quarry Hill Traders,East,Electronics,Pulse Wireless Headset,18,89.5,1611.0,773.28,837.72
+ORD-00292,2024-08-06,Evergreen Market Co,West,Office Supplies,Summit Gel Pens,12,8.4,100.8,39.31,61.49
+ORD-00293,2024-08-07,Riverbend Provisions,South,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00294,2024-08-07,Thistle Commons,East,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00295,2024-08-08,Northstar Depot,West,Electronics,Pulse Wireless Headset,18,89.5,1611.0,773.28,837.72
+ORD-00296,2024-08-08,Evergreen Market Co,Central,Electronics,Nova Tablet 10,9,329.0,2961.0,1835.82,1125.18
+ORD-00297,2024-08-10,Cedar Point Retail,North,Apparel,Trailhead Rain Jacket,15,118.0,1770.0,885.0,885.0
+ORD-00298,2024-08-11,Northstar Depot,North,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00299,2024-08-11,Orchid Bay Imports,East,Office Supplies,Summit Gel Pens,9,8.4,75.6,29.48,46.12
+ORD-00300,2024-08-12,Keystone Works,North,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00301,2024-08-13,Aster Field Supply,North,Furniture,Harbor Standing Desk,19,549.0,10431.0,6049.98,4381.02
+ORD-00302,2024-08-14,Orchid Bay Imports,East,Apparel,Trailhead Rain Jacket,19,118.0,2242.0,1121.0,1121.0
+ORD-00303,2024-08-14,Thistle Commons,East,Electronics,Orbit Smart Plug,6,24.99,149.94,61.48,88.46
+ORD-00304,2024-08-15,Evergreen Market Co,South,Electronics,Nova Tablet 10,2,329.0,658.0,407.96,250.04
+ORD-00305,2024-08-15,Riverbend Provisions,West,Furniture,Harbor Standing Desk,11,549.0,6039.0,3502.62,2536.38
+ORD-00306,2024-08-16,Orchid Bay Imports,East,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00307,2024-08-17,Driftwood Goods,South,Furniture,Cedar Bookshelf,17,139.0,2363.0,1228.76,1134.24
+ORD-00308,2024-08-17,Evergreen Market Co,South,Electronics,Nova Tablet 10,8,329.0,2632.0,1631.84,1000.16
+ORD-00309,2024-08-19,Harbor Lane Ltd,North,Electronics,Nova Tablet 10,17,329.0,5593.0,3467.66,2125.34
+ORD-00310,2024-08-19,Lumen Street Shop,East,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00311,2024-08-20,Cedar Point Retail,West,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00312,2024-08-22,Cedar Point Retail,North,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00313,2024-08-22,Meadowlark Mercantile,North,Office Supplies,Summit Gel Pens,3,8.4,25.2,9.83,15.37
+ORD-00314,2024-08-23,Thistle Commons,East,Office Supplies,Summit Gel Pens,10,8.4,84.0,32.76,51.24
+ORD-00315,2024-08-25,Riverbend Provisions,North,Apparel,Meadow Canvas Tote,19,34.0,646.0,303.62,342.38
+ORD-00316,2024-08-26,Thistle Commons,South,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00317,2024-08-28,Juniper & Vale,South,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00318,2024-08-29,Orchid Bay Imports,East,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00319,2024-09-01,Ironwood Hardware,West,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00320,2024-09-03,Silverleaf Outfitters,North,Furniture,Harbor Standing Desk,2,549.0,1098.0,636.84,461.16
+ORD-00321,2024-09-03,Granite Peak Stores,North,Apparel,Trailhead Rain Jacket,1,118.0,118.0,59.0,59.0
+ORD-00322,2024-09-05,Orchid Bay Imports,East,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00323,2024-09-06,Orchid Bay Imports,Central,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00324,2024-09-06,Northstar Depot,Central,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00325,2024-09-06,Harbor Lane Ltd,East,Office Supplies,Summit Gel Pens,19,8.4,159.6,62.24,97.36
+ORD-00326,2024-09-06,Quarry Hill Traders,South,Apparel,Meadow Canvas Tote,6,34.0,204.0,95.88,108.12
+ORD-00327,2024-09-07,Bluebird Outfitters,West,Apparel,Meadow Canvas Tote,2,34.0,68.0,31.96,36.04
+ORD-00328,2024-09-08,Cedar Point Retail,East,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00329,2024-09-09,Riverbend Provisions,Central,Furniture,Lumen Task Chair,5,219.0,1095.0,602.25,492.75
+ORD-00330,2024-09-09,Silverleaf Outfitters,Central,Electronics,Pulse Wireless Headset,19,89.5,1700.5,816.24,884.26
+ORD-00331,2024-09-09,Ironwood Hardware,Central,Office Supplies,Summit Gel Pens,7,8.4,58.8,22.93,35.87
+ORD-00332,2024-09-10,Ironwood Hardware,Central,Office Supplies,Summit Gel Pens,9,8.4,75.6,29.48,46.12
+ORD-00333,2024-09-10,Thistle Commons,North,Office Supplies,Ironclad Binder Set,7,16.2,113.4,52.16,61.24
+ORD-00334,2024-09-10,Meadowlark Mercantile,West,Electronics,Orbit Smart Plug,11,24.99,274.89,112.7,162.19
+ORD-00335,2024-09-11,Driftwood Goods,Central,Furniture,Lumen Task Chair,3,219.0,657.0,361.35,295.65
+ORD-00336,2024-09-11,Riverbend Provisions,Central,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00337,2024-09-12,Driftwood Goods,West,Electronics,Nova Tablet 10,18,329.0,5922.0,3671.64,2250.36
+ORD-00338,2024-09-13,Driftwood Goods,South,Furniture,Lumen Task Chair,3,219.0,657.0,361.35,295.65
+ORD-00339,2024-09-14,Bluebird Outfitters,North,Office Supplies,Ironclad Binder Set,16,16.2,259.2,119.23,139.97
+ORD-00340,2024-09-15,Pinecrest Supply,North,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00341,2024-09-15,Keystone Works,North,Electronics,Pulse Wireless Headset,11,89.5,984.5,472.56,511.94
+ORD-00342,2024-09-15,Thistle Commons,East,Electronics,Nova Tablet 10,8,329.0,2632.0,1631.84,1000.16
+ORD-00343,2024-09-16,Bluebird Outfitters,South,Office Supplies,Ironclad Binder Set,16,16.2,259.2,119.23,139.97
+ORD-00344,2024-09-18,Juniper & Vale,East,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00345,2024-09-19,Granite Peak Stores,South,Electronics,Pulse Wireless Headset,5,89.5,447.5,214.8,232.7
+ORD-00346,2024-09-19,Driftwood Goods,North,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00347,2024-09-19,Harbor Lane Ltd,West,Electronics,Pulse Wireless Headset,4,89.5,358.0,171.84,186.16
+ORD-00348,2024-09-21,Cedar Point Retail,East,Furniture,Cedar Bookshelf,6,139.0,834.0,433.68,400.32
+ORD-00349,2024-09-21,Riverbend Provisions,South,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00350,2024-09-23,Foxglove Trading,North,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00351,2024-09-24,Foxglove Trading,Central,Electronics,Nova Tablet 10,4,329.0,1316.0,815.92,500.08
+ORD-00352,2024-09-24,Riverbend Provisions,Central,Electronics,Orbit Smart Plug,1,24.99,24.99,10.25,14.74
+ORD-00353,2024-09-24,Driftwood Goods,North,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00354,2024-09-27,Silverleaf Outfitters,South,Electronics,Pulse Wireless Headset,8,89.5,716.0,343.68,372.32
+ORD-00355,2024-09-28,Granite Peak Stores,South,Office Supplies,Summit Gel Pens,1,8.4,8.4,3.28,5.12
+ORD-00356,2024-09-29,Riverbend Provisions,North,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00357,2024-09-30,Cedar Point Retail,West,Furniture,Cedar Bookshelf,17,139.0,2363.0,1228.76,1134.24
+ORD-00358,2024-10-04,Juniper & Vale,East,Furniture,Cedar Bookshelf,15,139.0,2085.0,1084.2,1000.8
+ORD-00359,2024-10-04,Bluebird Outfitters,North,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00360,2024-10-05,Keystone Works,East,Furniture,Lumen Task Chair,8,219.0,1752.0,963.6,788.4
+ORD-00361,2024-10-05,Orchid Bay Imports,West,Electronics,Nova Tablet 10,3,329.0,987.0,611.94,375.06
+ORD-00362,2024-10-05,Harbor Lane Ltd,North,Furniture,Cedar Bookshelf,15,139.0,2085.0,1084.2,1000.8
+ORD-00363,2024-10-07,Lumen Street Shop,West,Furniture,Cedar Bookshelf,7,139.0,973.0,505.96,467.04
+ORD-00364,2024-10-08,Orchid Bay Imports,North,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00365,2024-10-08,Bluebird Outfitters,Central,Office Supplies,Quill Notebook Pack,10,12.75,127.5,56.1,71.4
+ORD-00366,2024-10-08,Riverbend Provisions,East,Electronics,Nova Tablet 10,17,329.0,5593.0,3467.66,2125.34
+ORD-00367,2024-10-08,Harbor Lane Ltd,Central,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00368,2024-10-09,Northstar Depot,East,Electronics,Orbit Smart Plug,3,24.99,74.97,30.74,44.23
+ORD-00369,2024-10-09,Northstar Depot,East,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00370,2024-10-09,Quarry Hill Traders,West,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00371,2024-10-10,Bluebird Outfitters,North,Apparel,Meadow Canvas Tote,14,34.0,476.0,223.72,252.28
+ORD-00372,2024-10-10,Ironwood Hardware,East,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00373,2024-10-11,Orchid Bay Imports,East,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00374,2024-10-11,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,15,34.0,510.0,239.7,270.3
+ORD-00375,2024-10-11,Cedar Point Retail,East,Apparel,Trailhead Rain Jacket,5,118.0,590.0,295.0,295.0
+ORD-00376,2024-10-13,Thistle Commons,East,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00377,2024-10-13,Orchid Bay Imports,South,Electronics,Orbit Smart Plug,9,24.99,224.91,92.21,132.7
+ORD-00378,2024-10-14,Pinecrest Supply,North,Furniture,Lumen Task Chair,10,219.0,2190.0,1204.5,985.5
+ORD-00379,2024-10-16,Meadowlark Mercantile,West,Furniture,Cedar Bookshelf,12,139.0,1668.0,867.36,800.64
+ORD-00380,2024-10-16,Aster Field Supply,Central,Furniture,Lumen Task Chair,18,219.0,3942.0,2168.1,1773.9
+ORD-00381,2024-10-17,Quarry Hill Traders,Central,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00382,2024-10-18,Orchid Bay Imports,South,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00383,2024-10-18,Cedar Point Retail,South,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00384,2024-10-18,Aster Field Supply,East,Apparel,Trailhead Rain Jacket,20,118.0,2360.0,1180.0,1180.0
+ORD-00385,2024-10-19,Northstar Depot,North,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00386,2024-10-20,Pinecrest Supply,South,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00387,2024-10-22,Cedar Point Retail,West,Furniture,Cedar Bookshelf,18,139.0,2502.0,1301.04,1200.96
+ORD-00388,2024-10-22,Evergreen Market Co,South,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00389,2024-10-23,Cedar Point Retail,South,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00390,2024-10-23,Bluebird Outfitters,North,Office Supplies,Summit Gel Pens,6,8.4,50.4,19.66,30.74
+ORD-00391,2024-10-23,Harbor Lane Ltd,Central,Electronics,Orbit Smart Plug,17,24.99,424.83,174.18,250.65
+ORD-00392,2024-10-23,Silverleaf Outfitters,East,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00393,2024-10-23,Juniper & Vale,Central,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00394,2024-10-24,Meadowlark Mercantile,Central,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00395,2024-10-24,Lumen Street Shop,East,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00396,2024-10-27,Thistle Commons,East,Electronics,Pulse Wireless Headset,18,89.5,1611.0,773.28,837.72
+ORD-00397,2024-10-28,Orchid Bay Imports,South,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00398,2024-10-28,Orchid Bay Imports,South,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00399,2024-10-29,Evergreen Market Co,South,Apparel,Trailhead Rain Jacket,14,118.0,1652.0,826.0,826.0
+ORD-00400,2024-10-29,Harbor Lane Ltd,North,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00401,2024-10-29,Ironwood Hardware,West,Electronics,Nova Tablet 10,16,329.0,5264.0,3263.68,2000.32
+ORD-00402,2024-10-30,Granite Peak Stores,North,Electronics,Orbit Smart Plug,7,24.99,174.93,71.72,103.21
+ORD-00403,2024-10-30,Harbor Lane Ltd,East,Electronics,Pulse Wireless Headset,7,89.5,626.5,300.72,325.78
+ORD-00404,2024-10-31,Juniper & Vale,South,Furniture,Lumen Task Chair,8,219.0,1752.0,963.6,788.4
+ORD-00405,2024-10-31,Bluebird Outfitters,West,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00406,2024-10-31,Harbor Lane Ltd,North,Furniture,Lumen Task Chair,10,219.0,2190.0,1204.5,985.5
+ORD-00407,2024-11-01,Meadowlark Mercantile,West,Electronics,Nova Tablet 10,12,329.0,3948.0,2447.76,1500.24
+ORD-00408,2024-11-01,Lumen Street Shop,North,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00409,2024-11-02,Pinecrest Supply,North,Office Supplies,Summit Gel Pens,19,8.4,159.6,62.24,97.36
+ORD-00410,2024-11-02,Cedar Point Retail,West,Furniture,Harbor Standing Desk,16,549.0,8784.0,5094.72,3689.28
+ORD-00411,2024-11-03,Foxglove Trading,South,Office Supplies,Ironclad Binder Set,10,16.2,162.0,74.52,87.48
+ORD-00412,2024-11-03,Orchid Bay Imports,East,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00413,2024-11-07,Foxglove Trading,South,Office Supplies,Ironclad Binder Set,5,16.2,81.0,37.26,43.74
+ORD-00414,2024-11-08,Silverleaf Outfitters,Central,Apparel,Trailhead Rain Jacket,14,118.0,1652.0,826.0,826.0
+ORD-00415,2024-11-08,Granite Peak Stores,East,Office Supplies,Ironclad Binder Set,3,16.2,48.6,22.36,26.24
+ORD-00416,2024-11-09,Orchid Bay Imports,Central,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00417,2024-11-10,Driftwood Goods,South,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00418,2024-11-10,Juniper & Vale,South,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00419,2024-11-10,Northstar Depot,East,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00420,2024-11-11,Pinecrest Supply,North,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00421,2024-11-12,Northstar Depot,East,Furniture,Lumen Task Chair,17,219.0,3723.0,2047.65,1675.35
+ORD-00422,2024-11-12,Pinecrest Supply,South,Office Supplies,Ironclad Binder Set,8,16.2,129.6,59.62,69.98
+ORD-00423,2024-11-13,Quarry Hill Traders,West,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00424,2024-11-14,Driftwood Goods,Central,Electronics,Pulse Wireless Headset,6,89.5,537.0,257.76,279.24
+ORD-00425,2024-11-14,Riverbend Provisions,North,Furniture,Harbor Standing Desk,6,549.0,3294.0,1910.52,1383.48
+ORD-00426,2024-11-15,Lumen Street Shop,North,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00427,2024-11-16,Northstar Depot,East,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00428,2024-11-16,Driftwood Goods,South,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00429,2024-11-16,Lumen Street Shop,East,Electronics,Pulse Wireless Headset,4,89.5,358.0,171.84,186.16
+ORD-00430,2024-11-17,Northstar Depot,South,Electronics,Nova Tablet 10,15,329.0,4935.0,3059.7,1875.3
+ORD-00431,2024-11-18,Meadowlark Mercantile,East,Furniture,Lumen Task Chair,9,219.0,1971.0,1084.05,886.95
+ORD-00432,2024-11-19,Meadowlark Mercantile,East,Furniture,Harbor Standing Desk,2,549.0,1098.0,636.84,461.16
+ORD-00433,2024-11-19,Ironwood Hardware,South,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00434,2024-11-21,Pinecrest Supply,West,Office Supplies,Quill Notebook Pack,2,12.75,25.5,11.22,14.28
+ORD-00435,2024-11-21,Pinecrest Supply,West,Electronics,Pulse Wireless Headset,7,89.5,626.5,300.72,325.78
+ORD-00436,2024-11-22,Harbor Lane Ltd,West,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00437,2024-11-22,Cedar Point Retail,East,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00438,2024-11-23,Granite Peak Stores,East,Electronics,Pulse Wireless Headset,16,89.5,1432.0,687.36,744.64
+ORD-00439,2024-11-24,Driftwood Goods,South,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00440,2024-11-25,Juniper & Vale,West,Furniture,Harbor Standing Desk,18,549.0,9882.0,5731.56,4150.44
+ORD-00441,2024-11-26,Thistle Commons,North,Electronics,Nova Tablet 10,5,329.0,1645.0,1019.9,625.1
+ORD-00442,2024-11-27,Aster Field Supply,South,Furniture,Harbor Standing Desk,19,549.0,10431.0,6049.98,4381.02
+ORD-00443,2024-11-27,Harbor Lane Ltd,North,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00444,2024-11-28,Bluebird Outfitters,East,Electronics,Nova Tablet 10,2,329.0,658.0,407.96,250.04
+ORD-00445,2024-11-28,Silverleaf Outfitters,Central,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00446,2024-11-28,Pinecrest Supply,Central,Furniture,Harbor Standing Desk,18,549.0,9882.0,5731.56,4150.44
+ORD-00447,2024-11-30,Northstar Depot,South,Electronics,Pulse Wireless Headset,10,89.5,895.0,429.6,465.4
+ORD-00448,2024-12-01,Evergreen Market Co,North,Electronics,Nova Tablet 10,7,329.0,2303.0,1427.86,875.14
+ORD-00449,2024-12-02,Lumen Street Shop,West,Electronics,Orbit Smart Plug,6,24.99,149.94,61.48,88.46
+ORD-00450,2024-12-04,Riverbend Provisions,West,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00451,2024-12-04,Pinecrest Supply,North,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00452,2024-12-04,Foxglove Trading,West,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00453,2024-12-04,Riverbend Provisions,West,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00454,2024-12-04,Ironwood Hardware,North,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00455,2024-12-04,Orchid Bay Imports,South,Furniture,Lumen Task Chair,1,219.0,219.0,120.45,98.55
+ORD-00456,2024-12-04,Lumen Street Shop,South,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00457,2024-12-05,Driftwood Goods,West,Office Supplies,Ironclad Binder Set,19,16.2,307.8,141.59,166.21
+ORD-00458,2024-12-05,Cedar Point Retail,South,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00459,2024-12-05,Harbor Lane Ltd,North,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00460,2024-12-05,Lumen Street Shop,East,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00461,2024-12-07,Foxglove Trading,North,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00462,2024-12-10,Aster Field Supply,West,Apparel,Meadow Canvas Tote,13,34.0,442.0,207.74,234.26
+ORD-00463,2024-12-11,Meadowlark Mercantile,East,Office Supplies,Summit Gel Pens,11,8.4,92.4,36.04,56.36
+ORD-00464,2024-12-11,Riverbend Provisions,Central,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00465,2024-12-12,Thistle Commons,Central,Office Supplies,Ironclad Binder Set,3,16.2,48.6,22.36,26.24
+ORD-00466,2024-12-13,Orchid Bay Imports,West,Furniture,Harbor Standing Desk,14,549.0,7686.0,4457.88,3228.12
+ORD-00467,2024-12-13,Riverbend Provisions,East,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00468,2024-12-14,Ironwood Hardware,South,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00469,2024-12-17,Granite Peak Stores,East,Apparel,Trailhead Rain Jacket,7,118.0,826.0,413.0,413.0
+ORD-00470,2024-12-17,Orchid Bay Imports,South,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00471,2024-12-18,Thistle Commons,East,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00472,2024-12-18,Meadowlark Mercantile,Central,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00473,2024-12-19,Harbor Lane Ltd,North,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00474,2024-12-19,Evergreen Market Co,East,Office Supplies,Quill Notebook Pack,13,12.75,165.75,72.93,92.82
+ORD-00475,2024-12-20,Quarry Hill Traders,East,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00476,2024-12-22,Pinecrest Supply,North,Office Supplies,Ironclad Binder Set,16,16.2,259.2,119.23,139.97
+ORD-00477,2024-12-23,Harbor Lane Ltd,South,Office Supplies,Quill Notebook Pack,3,12.75,38.25,16.83,21.42
+ORD-00478,2024-12-24,Harbor Lane Ltd,North,Office Supplies,Ironclad Binder Set,2,16.2,32.4,14.9,17.5
+ORD-00479,2024-12-24,Riverbend Provisions,East,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00480,2024-12-24,Juniper & Vale,West,Apparel,Trailhead Rain Jacket,5,118.0,590.0,295.0,295.0
+ORD-00481,2024-12-25,Aster Field Supply,South,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00482,2024-12-26,Quarry Hill Traders,North,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00483,2024-12-27,Harbor Lane Ltd,Central,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00484,2024-12-27,Thistle Commons,West,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00485,2024-12-27,Bluebird Outfitters,North,Furniture,Harbor Standing Desk,19,549.0,10431.0,6049.98,4381.02
+ORD-00486,2024-12-28,Ironwood Hardware,Central,Furniture,Cedar Bookshelf,18,139.0,2502.0,1301.04,1200.96
+ORD-00487,2024-12-29,Granite Peak Stores,East,Electronics,Orbit Smart Plug,12,24.99,299.88,122.95,176.93
+ORD-00488,2024-12-30,Riverbend Provisions,West,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00489,2024-12-31,Harbor Lane Ltd,Central,Office Supplies,Ironclad Binder Set,20,16.2,324.0,149.04,174.96
+ORD-00490,2025-01-01,Cedar Point Retail,East,Apparel,Trailhead Rain Jacket,18,118.0,2124.0,1062.0,1062.0
+ORD-00491,2025-01-04,Driftwood Goods,North,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00492,2025-01-04,Ironwood Hardware,South,Office Supplies,Summit Gel Pens,3,8.4,25.2,9.83,15.37
+ORD-00493,2025-01-04,Aster Field Supply,West,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00494,2025-01-05,Orchid Bay Imports,South,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00495,2025-01-05,Meadowlark Mercantile,Central,Furniture,Harbor Standing Desk,12,549.0,6588.0,3821.04,2766.96
+ORD-00496,2025-01-06,Juniper & Vale,South,Furniture,Cedar Bookshelf,1,139.0,139.0,72.28,66.72
+ORD-00497,2025-01-07,Northstar Depot,North,Apparel,Meadow Canvas Tote,7,34.0,238.0,111.86,126.14
+ORD-00498,2025-01-07,Meadowlark Mercantile,South,Electronics,Nova Tablet 10,16,329.0,5264.0,3263.68,2000.32
+ORD-00499,2025-01-10,Riverbend Provisions,North,Furniture,Lumen Task Chair,18,219.0,3942.0,2168.1,1773.9
+ORD-00500,2025-01-11,Thistle Commons,South,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00501,2025-01-12,Pinecrest Supply,Central,Apparel,Meadow Canvas Tote,19,34.0,646.0,303.62,342.38
+ORD-00502,2025-01-12,Orchid Bay Imports,Central,Office Supplies,Ironclad Binder Set,19,16.2,307.8,141.59,166.21
+ORD-00503,2025-01-15,Riverbend Provisions,North,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00504,2025-01-16,Driftwood Goods,Central,Electronics,Pulse Wireless Headset,19,89.5,1700.5,816.24,884.26
+ORD-00505,2025-01-16,Aster Field Supply,East,Office Supplies,Summit Gel Pens,9,8.4,75.6,29.48,46.12
+ORD-00506,2025-01-17,Ironwood Hardware,North,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00507,2025-01-18,Evergreen Market Co,West,Apparel,Meadow Canvas Tote,9,34.0,306.0,143.82,162.18
+ORD-00508,2025-01-19,Foxglove Trading,North,Furniture,Cedar Bookshelf,6,139.0,834.0,433.68,400.32
+ORD-00509,2025-01-19,Ironwood Hardware,Central,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00510,2025-01-21,Orchid Bay Imports,East,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00511,2025-01-21,Meadowlark Mercantile,North,Office Supplies,Quill Notebook Pack,15,12.75,191.25,84.15,107.1
+ORD-00512,2025-01-21,Riverbend Provisions,West,Office Supplies,Quill Notebook Pack,13,12.75,165.75,72.93,92.82
+ORD-00513,2025-01-22,Lumen Street Shop,Central,Office Supplies,Quill Notebook Pack,16,12.75,204.0,89.76,114.24
+ORD-00514,2025-01-23,Keystone Works,South,Electronics,Nova Tablet 10,9,329.0,2961.0,1835.82,1125.18
+ORD-00515,2025-01-23,Silverleaf Outfitters,South,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00516,2025-01-24,Keystone Works,West,Furniture,Cedar Bookshelf,18,139.0,2502.0,1301.04,1200.96
+ORD-00517,2025-01-24,Evergreen Market Co,South,Office Supplies,Ironclad Binder Set,20,16.2,324.0,149.04,174.96
+ORD-00518,2025-01-25,Meadowlark Mercantile,West,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00519,2025-01-25,Driftwood Goods,West,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00520,2025-01-26,Bluebird Outfitters,West,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00521,2025-01-27,Quarry Hill Traders,Central,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00522,2025-01-28,Pinecrest Supply,North,Furniture,Lumen Task Chair,7,219.0,1533.0,843.15,689.85
+ORD-00523,2025-01-28,Orchid Bay Imports,Central,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00524,2025-01-31,Foxglove Trading,East,Electronics,Pulse Wireless Headset,18,89.5,1611.0,773.28,837.72
+ORD-00525,2025-02-01,Harbor Lane Ltd,East,Office Supplies,Ironclad Binder Set,5,16.2,81.0,37.26,43.74
+ORD-00526,2025-02-01,Ironwood Hardware,South,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00527,2025-02-01,Lumen Street Shop,South,Furniture,Harbor Standing Desk,19,549.0,10431.0,6049.98,4381.02
+ORD-00528,2025-02-01,Riverbend Provisions,West,Electronics,Pulse Wireless Headset,3,89.5,268.5,128.88,139.62
+ORD-00529,2025-02-01,Orchid Bay Imports,West,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00530,2025-02-02,Harbor Lane Ltd,Central,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00531,2025-02-03,Ironwood Hardware,West,Office Supplies,Quill Notebook Pack,1,12.75,12.75,5.61,7.14
+ORD-00532,2025-02-04,Riverbend Provisions,East,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00533,2025-02-05,Silverleaf Outfitters,North,Office Supplies,Quill Notebook Pack,20,12.75,255.0,112.2,142.8
+ORD-00534,2025-02-06,Thistle Commons,East,Furniture,Cedar Bookshelf,6,139.0,834.0,433.68,400.32
+ORD-00535,2025-02-06,Quarry Hill Traders,South,Electronics,Orbit Smart Plug,18,24.99,449.82,184.43,265.39
+ORD-00536,2025-02-06,Lumen Street Shop,North,Office Supplies,Quill Notebook Pack,9,12.75,114.75,50.49,64.26
+ORD-00537,2025-02-08,Aster Field Supply,East,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00538,2025-02-08,Pinecrest Supply,North,Apparel,Trailhead Rain Jacket,14,118.0,1652.0,826.0,826.0
+ORD-00539,2025-02-09,Orchid Bay Imports,South,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00540,2025-02-09,Quarry Hill Traders,East,Office Supplies,Quill Notebook Pack,2,12.75,25.5,11.22,14.28
+ORD-00541,2025-02-09,Aster Field Supply,Central,Apparel,Meadow Canvas Tote,14,34.0,476.0,223.72,252.28
+ORD-00542,2025-02-09,Quarry Hill Traders,North,Furniture,Harbor Standing Desk,12,549.0,6588.0,3821.04,2766.96
+ORD-00543,2025-02-11,Keystone Works,East,Office Supplies,Ironclad Binder Set,12,16.2,194.4,89.42,104.98
+ORD-00544,2025-02-11,Keystone Works,East,Furniture,Cedar Bookshelf,6,139.0,834.0,433.68,400.32
+ORD-00545,2025-02-12,Lumen Street Shop,West,Furniture,Harbor Standing Desk,10,549.0,5490.0,3184.2,2305.8
+ORD-00546,2025-02-13,Riverbend Provisions,East,Apparel,Meadow Canvas Tote,17,34.0,578.0,271.66,306.34
+ORD-00547,2025-02-14,Bluebird Outfitters,South,Office Supplies,Summit Gel Pens,7,8.4,58.8,22.93,35.87
+ORD-00548,2025-02-14,Meadowlark Mercantile,West,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00549,2025-02-16,Lumen Street Shop,North,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00550,2025-02-17,Evergreen Market Co,Central,Furniture,Lumen Task Chair,17,219.0,3723.0,2047.65,1675.35
+ORD-00551,2025-02-18,Harbor Lane Ltd,East,Furniture,Lumen Task Chair,8,219.0,1752.0,963.6,788.4
+ORD-00552,2025-02-18,Aster Field Supply,East,Furniture,Lumen Task Chair,4,219.0,876.0,481.8,394.2
+ORD-00553,2025-02-18,Foxglove Trading,South,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00554,2025-02-19,Riverbend Provisions,North,Apparel,Trailhead Rain Jacket,10,118.0,1180.0,590.0,590.0
+ORD-00555,2025-02-20,Thistle Commons,South,Furniture,Cedar Bookshelf,18,139.0,2502.0,1301.04,1200.96
+ORD-00556,2025-02-20,Pinecrest Supply,Central,Office Supplies,Summit Gel Pens,7,8.4,58.8,22.93,35.87
+ORD-00557,2025-02-21,Ironwood Hardware,North,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00558,2025-02-22,Evergreen Market Co,East,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00559,2025-02-23,Aster Field Supply,South,Electronics,Orbit Smart Plug,1,24.99,24.99,10.25,14.74
+ORD-00560,2025-02-23,Riverbend Provisions,Central,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00561,2025-02-24,Orchid Bay Imports,North,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00562,2025-02-24,Lumen Street Shop,South,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00563,2025-02-24,Quarry Hill Traders,Central,Office Supplies,Quill Notebook Pack,7,12.75,89.25,39.27,49.98
+ORD-00564,2025-02-25,Harbor Lane Ltd,East,Electronics,Orbit Smart Plug,11,24.99,274.89,112.7,162.19
+ORD-00565,2025-02-25,Orchid Bay Imports,North,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00566,2025-02-26,Northstar Depot,Central,Electronics,Nova Tablet 10,18,329.0,5922.0,3671.64,2250.36
+ORD-00567,2025-02-27,Meadowlark Mercantile,North,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00568,2025-03-01,Riverbend Provisions,West,Apparel,Trailhead Rain Jacket,12,118.0,1416.0,708.0,708.0
+ORD-00569,2025-03-01,Orchid Bay Imports,West,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00570,2025-03-01,Riverbend Provisions,Central,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00571,2025-03-02,Keystone Works,East,Furniture,Cedar Bookshelf,8,139.0,1112.0,578.24,533.76
+ORD-00572,2025-03-02,Silverleaf Outfitters,West,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00573,2025-03-04,Thistle Commons,South,Office Supplies,Ironclad Binder Set,13,16.2,210.6,96.88,113.72
+ORD-00574,2025-03-05,Pinecrest Supply,North,Office Supplies,Ironclad Binder Set,8,16.2,129.6,59.62,69.98
+ORD-00575,2025-03-08,Foxglove Trading,East,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00576,2025-03-09,Granite Peak Stores,Central,Office Supplies,Ironclad Binder Set,20,16.2,324.0,149.04,174.96
+ORD-00577,2025-03-09,Driftwood Goods,East,Apparel,Trailhead Rain Jacket,17,118.0,2006.0,1003.0,1003.0
+ORD-00578,2025-03-09,Meadowlark Mercantile,North,Furniture,Lumen Task Chair,5,219.0,1095.0,602.25,492.75
+ORD-00579,2025-03-09,Foxglove Trading,West,Apparel,Trailhead Rain Jacket,13,118.0,1534.0,767.0,767.0
+ORD-00580,2025-03-09,Meadowlark Mercantile,East,Apparel,Meadow Canvas Tote,9,34.0,306.0,143.82,162.18
+ORD-00581,2025-03-10,Riverbend Provisions,West,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00582,2025-03-11,Riverbend Provisions,East,Office Supplies,Ironclad Binder Set,12,16.2,194.4,89.42,104.98
+ORD-00583,2025-03-13,Quarry Hill Traders,East,Apparel,Trailhead Rain Jacket,13,118.0,1534.0,767.0,767.0
+ORD-00584,2025-03-14,Silverleaf Outfitters,West,Furniture,Lumen Task Chair,19,219.0,4161.0,2288.55,1872.45
+ORD-00585,2025-03-14,Lumen Street Shop,North,Furniture,Cedar Bookshelf,18,139.0,2502.0,1301.04,1200.96
+ORD-00586,2025-03-15,Ironwood Hardware,Central,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00587,2025-03-16,Thistle Commons,South,Office Supplies,Summit Gel Pens,11,8.4,92.4,36.04,56.36
+ORD-00588,2025-03-17,Evergreen Market Co,South,Furniture,Cedar Bookshelf,12,139.0,1668.0,867.36,800.64
+ORD-00589,2025-03-17,Foxglove Trading,Central,Office Supplies,Summit Gel Pens,1,8.4,8.4,3.28,5.12
+ORD-00590,2025-03-22,Thistle Commons,Central,Furniture,Cedar Bookshelf,11,139.0,1529.0,795.08,733.92
+ORD-00591,2025-03-22,Pinecrest Supply,North,Furniture,Harbor Standing Desk,9,549.0,4941.0,2865.78,2075.22
+ORD-00592,2025-03-23,Meadowlark Mercantile,West,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00593,2025-03-24,Riverbend Provisions,East,Furniture,Lumen Task Chair,6,219.0,1314.0,722.7,591.3
+ORD-00594,2025-03-24,Northstar Depot,South,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00595,2025-03-24,Meadowlark Mercantile,West,Electronics,Pulse Wireless Headset,10,89.5,895.0,429.6,465.4
+ORD-00596,2025-03-27,Orchid Bay Imports,East,Furniture,Cedar Bookshelf,19,139.0,2641.0,1373.32,1267.68
+ORD-00597,2025-03-27,Orchid Bay Imports,North,Electronics,Pulse Wireless Headset,6,89.5,537.0,257.76,279.24
+ORD-00598,2025-03-28,Lumen Street Shop,Central,Electronics,Orbit Smart Plug,3,24.99,74.97,30.74,44.23
+ORD-00599,2025-03-28,Northstar Depot,East,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00600,2025-03-28,Driftwood Goods,South,Furniture,Cedar Bookshelf,17,139.0,2363.0,1228.76,1134.24
+ORD-00601,2025-03-29,Thistle Commons,Central,Apparel,Trailhead Rain Jacket,11,118.0,1298.0,649.0,649.0
+ORD-00602,2025-03-30,Foxglove Trading,East,Electronics,Pulse Wireless Headset,4,89.5,358.0,171.84,186.16
+ORD-00603,2025-03-30,Orchid Bay Imports,South,Furniture,Cedar Bookshelf,7,139.0,973.0,505.96,467.04
+ORD-00604,2025-03-31,Cedar Point Retail,East,Office Supplies,Summit Gel Pens,6,8.4,50.4,19.66,30.74
+ORD-00605,2025-03-31,Lumen Street Shop,East,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00606,2025-04-01,Foxglove Trading,West,Office Supplies,Quill Notebook Pack,18,12.75,229.5,100.98,128.52
+ORD-00607,2025-04-03,Aster Field Supply,North,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00608,2025-04-05,Silverleaf Outfitters,South,Office Supplies,Ironclad Binder Set,2,16.2,32.4,14.9,17.5
+ORD-00609,2025-04-05,Harbor Lane Ltd,South,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86
+ORD-00610,2025-04-05,Orchid Bay Imports,East,Electronics,Pulse Wireless Headset,6,89.5,537.0,257.76,279.24
+ORD-00611,2025-04-06,Orchid Bay Imports,East,Office Supplies,Ironclad Binder Set,13,16.2,210.6,96.88,113.72
+ORD-00612,2025-04-06,Lumen Street Shop,North,Electronics,Pulse Wireless Headset,8,89.5,716.0,343.68,372.32
+ORD-00613,2025-04-07,Bluebird Outfitters,North,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00614,2025-04-09,Lumen Street Shop,Central,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00615,2025-04-09,Keystone Works,South,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00616,2025-04-09,Thistle Commons,Central,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00617,2025-04-10,Lumen Street Shop,East,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00618,2025-04-10,Cedar Point Retail,South,Furniture,Harbor Standing Desk,4,549.0,2196.0,1273.68,922.32
+ORD-00619,2025-04-11,Lumen Street Shop,North,Furniture,Harbor Standing Desk,17,549.0,9333.0,5413.14,3919.86
+ORD-00620,2025-04-12,Aster Field Supply,South,Electronics,Pulse Wireless Headset,17,89.5,1521.5,730.32,791.18
+ORD-00621,2025-04-13,Keystone Works,North,Electronics,Orbit Smart Plug,10,24.99,249.9,102.46,147.44
+ORD-00622,2025-04-13,Cedar Point Retail,North,Office Supplies,Quill Notebook Pack,20,12.75,255.0,112.2,142.8
+ORD-00623,2025-04-13,Driftwood Goods,East,Furniture,Cedar Bookshelf,7,139.0,973.0,505.96,467.04
+ORD-00624,2025-04-13,Thistle Commons,South,Furniture,Cedar Bookshelf,12,139.0,1668.0,867.36,800.64
+ORD-00625,2025-04-13,Silverleaf Outfitters,West,Furniture,Lumen Task Chair,6,219.0,1314.0,722.7,591.3
+ORD-00626,2025-04-13,Evergreen Market Co,East,Office Supplies,Quill Notebook Pack,19,12.75,242.25,106.59,135.66
+ORD-00627,2025-04-13,Granite Peak Stores,East,Office Supplies,Quill Notebook Pack,7,12.75,89.25,39.27,49.98
+ORD-00628,2025-04-15,Cedar Point Retail,East,Office Supplies,Quill Notebook Pack,1,12.75,12.75,5.61,7.14
+ORD-00629,2025-04-15,Orchid Bay Imports,Central,Furniture,Harbor Standing Desk,3,549.0,1647.0,955.26,691.74
+ORD-00630,2025-04-16,Lumen Street Shop,East,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00631,2025-04-16,Lumen Street Shop,North,Electronics,Orbit Smart Plug,20,24.99,499.8,204.92,294.88
+ORD-00632,2025-04-16,Lumen Street Shop,South,Furniture,Harbor Standing Desk,8,549.0,4392.0,2547.36,1844.64
+ORD-00633,2025-04-16,Foxglove Trading,East,Office Supplies,Summit Gel Pens,16,8.4,134.4,52.42,81.98
+ORD-00634,2025-04-17,Bluebird Outfitters,South,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00635,2025-04-18,Meadowlark Mercantile,East,Furniture,Harbor Standing Desk,6,549.0,3294.0,1910.52,1383.48
+ORD-00636,2025-04-19,Ironwood Hardware,North,Office Supplies,Summit Gel Pens,10,8.4,84.0,32.76,51.24
+ORD-00637,2025-04-20,Silverleaf Outfitters,Central,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00638,2025-04-20,Silverleaf Outfitters,Central,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00639,2025-04-20,Bluebird Outfitters,North,Furniture,Lumen Task Chair,9,219.0,1971.0,1084.05,886.95
+ORD-00640,2025-04-21,Orchid Bay Imports,West,Apparel,Trailhead Rain Jacket,11,118.0,1298.0,649.0,649.0
+ORD-00641,2025-04-21,Northstar Depot,Central,Office Supplies,Ironclad Binder Set,16,16.2,259.2,119.23,139.97
+ORD-00642,2025-04-21,Juniper & Vale,Central,Furniture,Lumen Task Chair,1,219.0,219.0,120.45,98.55
+ORD-00643,2025-04-21,Juniper & Vale,South,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00644,2025-04-21,Ironwood Hardware,South,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00645,2025-04-24,Quarry Hill Traders,East,Office Supplies,Quill Notebook Pack,20,12.75,255.0,112.2,142.8
+ORD-00646,2025-04-26,Juniper & Vale,North,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00647,2025-04-27,Aster Field Supply,Central,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00648,2025-04-27,Pinecrest Supply,East,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00649,2025-04-28,Bluebird Outfitters,East,Electronics,Nova Tablet 10,3,329.0,987.0,611.94,375.06
+ORD-00650,2025-04-28,Quarry Hill Traders,East,Furniture,Lumen Task Chair,2,219.0,438.0,240.9,197.1
+ORD-00651,2025-04-28,Granite Peak Stores,Central,Apparel,Trailhead Rain Jacket,3,118.0,354.0,177.0,177.0
+ORD-00652,2025-04-29,Harbor Lane Ltd,West,Apparel,Trailhead Rain Jacket,19,118.0,2242.0,1121.0,1121.0
+ORD-00653,2025-04-30,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,1,34.0,34.0,15.98,18.02
+ORD-00654,2025-05-02,Orchid Bay Imports,East,Electronics,Pulse Wireless Headset,3,89.5,268.5,128.88,139.62
+ORD-00655,2025-05-02,Quarry Hill Traders,South,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00656,2025-05-03,Quarry Hill Traders,Central,Electronics,Nova Tablet 10,19,329.0,6251.0,3875.62,2375.38
+ORD-00657,2025-05-03,Granite Peak Stores,East,Office Supplies,Quill Notebook Pack,16,12.75,204.0,89.76,114.24
+ORD-00658,2025-05-03,Meadowlark Mercantile,North,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00659,2025-05-04,Evergreen Market Co,West,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00660,2025-05-04,Aster Field Supply,East,Electronics,Nova Tablet 10,17,329.0,5593.0,3467.66,2125.34
+ORD-00661,2025-05-05,Orchid Bay Imports,East,Furniture,Lumen Task Chair,16,219.0,3504.0,1927.2,1576.8
+ORD-00662,2025-05-05,Granite Peak Stores,South,Apparel,Meadow Canvas Tote,9,34.0,306.0,143.82,162.18
+ORD-00663,2025-05-05,Silverleaf Outfitters,West,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00664,2025-05-05,Silverleaf Outfitters,South,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00665,2025-05-06,Lumen Street Shop,Central,Office Supplies,Summit Gel Pens,11,8.4,92.4,36.04,56.36
+ORD-00666,2025-05-08,Cedar Point Retail,East,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00667,2025-05-09,Harbor Lane Ltd,West,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00668,2025-05-09,Pinecrest Supply,North,Apparel,Trailhead Rain Jacket,20,118.0,2360.0,1180.0,1180.0
+ORD-00669,2025-05-10,Lumen Street Shop,East,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00670,2025-05-10,Orchid Bay Imports,South,Office Supplies,Summit Gel Pens,14,8.4,117.6,45.86,71.74
+ORD-00671,2025-05-11,Keystone Works,North,Electronics,Orbit Smart Plug,19,24.99,474.81,194.67,280.14
+ORD-00672,2025-05-11,Lumen Street Shop,Central,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00673,2025-05-12,Granite Peak Stores,South,Furniture,Harbor Standing Desk,11,549.0,6039.0,3502.62,2536.38
+ORD-00674,2025-05-14,Granite Peak Stores,East,Furniture,Cedar Bookshelf,6,139.0,834.0,433.68,400.32
+ORD-00675,2025-05-14,Keystone Works,South,Electronics,Orbit Smart Plug,3,24.99,74.97,30.74,44.23
+ORD-00676,2025-05-15,Riverbend Provisions,South,Furniture,Harbor Standing Desk,14,549.0,7686.0,4457.88,3228.12
+ORD-00677,2025-05-15,Thistle Commons,West,Furniture,Harbor Standing Desk,12,549.0,6588.0,3821.04,2766.96
+ORD-00678,2025-05-17,Orchid Bay Imports,North,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00679,2025-05-18,Cedar Point Retail,Central,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00680,2025-05-19,Evergreen Market Co,North,Furniture,Lumen Task Chair,9,219.0,1971.0,1084.05,886.95
+ORD-00681,2025-05-20,Aster Field Supply,East,Electronics,Orbit Smart Plug,8,24.99,199.92,81.97,117.95
+ORD-00682,2025-05-22,Bluebird Outfitters,South,Office Supplies,Quill Notebook Pack,5,12.75,63.75,28.05,35.7
+ORD-00683,2025-05-24,Silverleaf Outfitters,South,Apparel,Meadow Canvas Tote,8,34.0,272.0,127.84,144.16
+ORD-00684,2025-05-24,Northstar Depot,South,Electronics,Pulse Wireless Headset,1,89.5,89.5,42.96,46.54
+ORD-00685,2025-05-24,Riverbend Provisions,East,Apparel,Meadow Canvas Tote,1,34.0,34.0,15.98,18.02
+ORD-00686,2025-05-24,Granite Peak Stores,Central,Electronics,Pulse Wireless Headset,4,89.5,358.0,171.84,186.16
+ORD-00687,2025-05-25,Northstar Depot,Central,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00688,2025-05-25,Orchid Bay Imports,East,Office Supplies,Summit Gel Pens,3,8.4,25.2,9.83,15.37
+ORD-00689,2025-05-29,Bluebird Outfitters,North,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00690,2025-05-31,Orchid Bay Imports,East,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00691,2025-05-31,Foxglove Trading,North,Electronics,Nova Tablet 10,19,329.0,6251.0,3875.62,2375.38
+ORD-00692,2025-06-01,Thistle Commons,North,Furniture,Harbor Standing Desk,8,549.0,4392.0,2547.36,1844.64
+ORD-00693,2025-06-01,Orchid Bay Imports,South,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00694,2025-06-03,Quarry Hill Traders,Central,Apparel,Trailhead Rain Jacket,11,118.0,1298.0,649.0,649.0
+ORD-00695,2025-06-03,Juniper & Vale,South,Apparel,Meadow Canvas Tote,12,34.0,408.0,191.76,216.24
+ORD-00696,2025-06-04,Cedar Point Retail,South,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00697,2025-06-04,Orchid Bay Imports,West,Furniture,Cedar Bookshelf,17,139.0,2363.0,1228.76,1134.24
+ORD-00698,2025-06-06,Quarry Hill Traders,Central,Furniture,Lumen Task Chair,8,219.0,1752.0,963.6,788.4
+ORD-00699,2025-06-07,Pinecrest Supply,South,Apparel,Meadow Canvas Tote,7,34.0,238.0,111.86,126.14
+ORD-00700,2025-06-07,Lumen Street Shop,North,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00701,2025-06-07,Lumen Street Shop,Central,Electronics,Pulse Wireless Headset,1,89.5,89.5,42.96,46.54
+ORD-00702,2025-06-09,Evergreen Market Co,West,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00703,2025-06-09,Pinecrest Supply,West,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00704,2025-06-09,Aster Field Supply,North,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00705,2025-06-10,Harbor Lane Ltd,East,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00706,2025-06-11,Foxglove Trading,North,Furniture,Cedar Bookshelf,2,139.0,278.0,144.56,133.44
+ORD-00707,2025-06-13,Granite Peak Stores,North,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00708,2025-06-13,Harbor Lane Ltd,North,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00709,2025-06-15,Orchid Bay Imports,South,Furniture,Cedar Bookshelf,16,139.0,2224.0,1156.48,1067.52
+ORD-00710,2025-06-15,Quarry Hill Traders,Central,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00711,2025-06-16,Thistle Commons,Central,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00712,2025-06-18,Ironwood Hardware,Central,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00713,2025-06-19,Thistle Commons,South,Office Supplies,Summit Gel Pens,17,8.4,142.8,55.69,87.11
+ORD-00714,2025-06-19,Quarry Hill Traders,East,Office Supplies,Summit Gel Pens,12,8.4,100.8,39.31,61.49
+ORD-00715,2025-06-19,Granite Peak Stores,East,Furniture,Harbor Standing Desk,9,549.0,4941.0,2865.78,2075.22
+ORD-00716,2025-06-20,Bluebird Outfitters,North,Office Supplies,Ironclad Binder Set,2,16.2,32.4,14.9,17.5
+ORD-00717,2025-06-20,Evergreen Market Co,South,Electronics,Pulse Wireless Headset,4,89.5,358.0,171.84,186.16
+ORD-00718,2025-06-21,Thistle Commons,East,Furniture,Lumen Task Chair,19,219.0,4161.0,2288.55,1872.45
+ORD-00719,2025-06-22,Riverbend Provisions,Central,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00720,2025-06-22,Northstar Depot,West,Office Supplies,Quill Notebook Pack,16,12.75,204.0,89.76,114.24
+ORD-00721,2025-06-22,Lumen Street Shop,North,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00722,2025-06-23,Bluebird Outfitters,East,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00723,2025-06-23,Ironwood Hardware,East,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00724,2025-06-24,Northstar Depot,South,Office Supplies,Quill Notebook Pack,17,12.75,216.75,95.37,121.38
+ORD-00725,2025-06-24,Lumen Street Shop,North,Office Supplies,Ironclad Binder Set,15,16.2,243.0,111.78,131.22
+ORD-00726,2025-06-24,Keystone Works,Central,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00727,2025-06-26,Juniper & Vale,West,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00728,2025-06-27,Quarry Hill Traders,South,Office Supplies,Ironclad Binder Set,4,16.2,64.8,29.81,34.99
+ORD-00729,2025-06-27,Pinecrest Supply,Central,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00730,2025-06-29,Harbor Lane Ltd,Central,Electronics,Orbit Smart Plug,13,24.99,324.87,133.2,191.67
+ORD-00731,2025-07-02,Aster Field Supply,Central,Office Supplies,Summit Gel Pens,20,8.4,168.0,65.52,102.48
+ORD-00732,2025-07-02,Granite Peak Stores,North,Furniture,Cedar Bookshelf,3,139.0,417.0,216.84,200.16
+ORD-00733,2025-07-02,Lumen Street Shop,South,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00734,2025-07-02,Lumen Street Shop,West,Electronics,Pulse Wireless Headset,10,89.5,895.0,429.6,465.4
+ORD-00735,2025-07-03,Driftwood Goods,West,Electronics,Nova Tablet 10,15,329.0,4935.0,3059.7,1875.3
+ORD-00736,2025-07-03,Evergreen Market Co,South,Furniture,Harbor Standing Desk,19,549.0,10431.0,6049.98,4381.02
+ORD-00737,2025-07-03,Foxglove Trading,East,Apparel,Trailhead Rain Jacket,4,118.0,472.0,236.0,236.0
+ORD-00738,2025-07-04,Pinecrest Supply,South,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00739,2025-07-06,Pinecrest Supply,West,Furniture,Lumen Task Chair,17,219.0,3723.0,2047.65,1675.35
+ORD-00740,2025-07-06,Lumen Street Shop,Central,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00741,2025-07-06,Granite Peak Stores,North,Office Supplies,Summit Gel Pens,8,8.4,67.2,26.21,40.99
+ORD-00742,2025-07-07,Ironwood Hardware,South,Electronics,Orbit Smart Plug,5,24.99,124.95,51.23,73.72
+ORD-00743,2025-07-08,Northstar Depot,Central,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00744,2025-07-10,Silverleaf Outfitters,North,Apparel,Meadow Canvas Tote,9,34.0,306.0,143.82,162.18
+ORD-00745,2025-07-11,Harbor Lane Ltd,South,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00746,2025-07-13,Pinecrest Supply,South,Electronics,Orbit Smart Plug,5,24.99,124.95,51.23,73.72
+ORD-00747,2025-07-13,Foxglove Trading,West,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00748,2025-07-16,Foxglove Trading,East,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00749,2025-07-16,Evergreen Market Co,East,Furniture,Harbor Standing Desk,9,549.0,4941.0,2865.78,2075.22
+ORD-00750,2025-07-17,Bluebird Outfitters,West,Apparel,Meadow Canvas Tote,13,34.0,442.0,207.74,234.26
+ORD-00751,2025-07-17,Ironwood Hardware,Central,Office Supplies,Ironclad Binder Set,15,16.2,243.0,111.78,131.22
+ORD-00752,2025-07-17,Meadowlark Mercantile,West,Office Supplies,Ironclad Binder Set,8,16.2,129.6,59.62,69.98
+ORD-00753,2025-07-18,Northstar Depot,North,Electronics,Nova Tablet 10,18,329.0,5922.0,3671.64,2250.36
+ORD-00754,2025-07-19,Bluebird Outfitters,North,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00755,2025-07-20,Northstar Depot,South,Electronics,Orbit Smart Plug,2,24.99,49.98,20.49,29.49
+ORD-00756,2025-07-21,Evergreen Market Co,South,Office Supplies,Quill Notebook Pack,10,12.75,127.5,56.1,71.4
+ORD-00757,2025-07-22,Quarry Hill Traders,West,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00758,2025-07-23,Riverbend Provisions,South,Office Supplies,Quill Notebook Pack,15,12.75,191.25,84.15,107.1
+ORD-00759,2025-07-25,Meadowlark Mercantile,East,Furniture,Cedar Bookshelf,4,139.0,556.0,289.12,266.88
+ORD-00760,2025-07-29,Keystone Works,North,Apparel,Trailhead Rain Jacket,18,118.0,2124.0,1062.0,1062.0
+ORD-00761,2025-07-29,Driftwood Goods,East,Office Supplies,Ironclad Binder Set,13,16.2,210.6,96.88,113.72
+ORD-00762,2025-07-29,Ironwood Hardware,South,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00763,2025-07-30,Granite Peak Stores,West,Apparel,Trailhead Rain Jacket,5,118.0,590.0,295.0,295.0
+ORD-00764,2025-07-31,Aster Field Supply,North,Office Supplies,Quill Notebook Pack,19,12.75,242.25,106.59,135.66
+ORD-00765,2025-07-31,Granite Peak Stores,West,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00766,2025-08-01,Granite Peak Stores,North,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00767,2025-08-01,Aster Field Supply,South,Electronics,Orbit Smart Plug,3,24.99,74.97,30.74,44.23
+ORD-00768,2025-08-02,Foxglove Trading,South,Office Supplies,Ironclad Binder Set,14,16.2,226.8,104.33,122.47
+ORD-00769,2025-08-03,Keystone Works,South,Electronics,Pulse Wireless Headset,7,89.5,626.5,300.72,325.78
+ORD-00770,2025-08-03,Meadowlark Mercantile,Central,Apparel,Trailhead Rain Jacket,8,118.0,944.0,472.0,472.0
+ORD-00771,2025-08-03,Lumen Street Shop,East,Electronics,Orbit Smart Plug,19,24.99,474.81,194.67,280.14
+ORD-00772,2025-08-05,Juniper & Vale,West,Furniture,Lumen Task Chair,20,219.0,4380.0,2409.0,1971.0
+ORD-00773,2025-08-06,Riverbend Provisions,South,Office Supplies,Quill Notebook Pack,2,12.75,25.5,11.22,14.28
+ORD-00774,2025-08-07,Quarry Hill Traders,Central,Electronics,Nova Tablet 10,17,329.0,5593.0,3467.66,2125.34
+ORD-00775,2025-08-08,Meadowlark Mercantile,South,Furniture,Harbor Standing Desk,8,549.0,4392.0,2547.36,1844.64
+ORD-00776,2025-08-08,Lumen Street Shop,Central,Furniture,Harbor Standing Desk,13,549.0,7137.0,4139.46,2997.54
+ORD-00777,2025-08-08,Northstar Depot,Central,Furniture,Lumen Task Chair,7,219.0,1533.0,843.15,689.85
+ORD-00778,2025-08-08,Quarry Hill Traders,South,Office Supplies,Ironclad Binder Set,8,16.2,129.6,59.62,69.98
+ORD-00779,2025-08-08,Riverbend Provisions,West,Electronics,Nova Tablet 10,13,329.0,4277.0,2651.74,1625.26
+ORD-00780,2025-08-10,Harbor Lane Ltd,West,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86
+ORD-00781,2025-08-10,Meadowlark Mercantile,West,Apparel,Trailhead Rain Jacket,14,118.0,1652.0,826.0,826.0
+ORD-00782,2025-08-10,Driftwood Goods,South,Furniture,Lumen Task Chair,4,219.0,876.0,481.8,394.2
+ORD-00783,2025-08-12,Meadowlark Mercantile,West,Apparel,Trailhead Rain Jacket,1,118.0,118.0,59.0,59.0
+ORD-00784,2025-08-12,Meadowlark Mercantile,West,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00785,2025-08-12,Harbor Lane Ltd,East,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00786,2025-08-13,Granite Peak Stores,East,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00787,2025-08-13,Foxglove Trading,West,Furniture,Harbor Standing Desk,6,549.0,3294.0,1910.52,1383.48
+ORD-00788,2025-08-13,Silverleaf Outfitters,South,Apparel,Meadow Canvas Tote,17,34.0,578.0,271.66,306.34
+ORD-00789,2025-08-15,Cedar Point Retail,North,Electronics,Nova Tablet 10,7,329.0,2303.0,1427.86,875.14
+ORD-00790,2025-08-16,Lumen Street Shop,South,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00791,2025-08-18,Aster Field Supply,North,Office Supplies,Summit Gel Pens,11,8.4,92.4,36.04,56.36
+ORD-00792,2025-08-19,Riverbend Provisions,South,Electronics,Nova Tablet 10,12,329.0,3948.0,2447.76,1500.24
+ORD-00793,2025-08-19,Silverleaf Outfitters,North,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00794,2025-08-19,Silverleaf Outfitters,West,Office Supplies,Ironclad Binder Set,16,16.2,259.2,119.23,139.97
+ORD-00795,2025-08-20,Pinecrest Supply,South,Furniture,Harbor Standing Desk,2,549.0,1098.0,636.84,461.16
+ORD-00796,2025-08-21,Driftwood Goods,South,Furniture,Harbor Standing Desk,5,549.0,2745.0,1592.1,1152.9
+ORD-00797,2025-08-22,Juniper & Vale,West,Furniture,Cedar Bookshelf,9,139.0,1251.0,650.52,600.48
+ORD-00798,2025-08-22,Pinecrest Supply,Central,Office Supplies,Ironclad Binder Set,14,16.2,226.8,104.33,122.47
+ORD-00799,2025-08-23,Granite Peak Stores,South,Office Supplies,Ironclad Binder Set,7,16.2,113.4,52.16,61.24
+ORD-00800,2025-08-23,Harbor Lane Ltd,South,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00801,2025-08-23,Cedar Point Retail,East,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00802,2025-08-23,Driftwood Goods,East,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00803,2025-08-23,Riverbend Provisions,East,Electronics,Orbit Smart Plug,16,24.99,399.84,163.93,235.91
+ORD-00804,2025-08-24,Aster Field Supply,East,Apparel,Meadow Canvas Tote,19,34.0,646.0,303.62,342.38
+ORD-00805,2025-08-24,Cedar Point Retail,North,Electronics,Pulse Wireless Headset,1,89.5,89.5,42.96,46.54
+ORD-00806,2025-08-24,Quarry Hill Traders,West,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00807,2025-08-25,Lumen Street Shop,Central,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00808,2025-08-25,Riverbend Provisions,Central,Apparel,Meadow Canvas Tote,12,34.0,408.0,191.76,216.24
+ORD-00809,2025-08-26,Ironwood Hardware,North,Furniture,Harbor Standing Desk,15,549.0,8235.0,4776.3,3458.7
+ORD-00810,2025-08-26,Meadowlark Mercantile,East,Electronics,Orbit Smart Plug,4,24.99,99.96,40.98,58.98
+ORD-00811,2025-08-29,Harbor Lane Ltd,North,Furniture,Harbor Standing Desk,3,549.0,1647.0,955.26,691.74
+ORD-00812,2025-08-29,Silverleaf Outfitters,South,Office Supplies,Ironclad Binder Set,6,16.2,97.2,44.71,52.49
+ORD-00813,2025-08-29,Riverbend Provisions,South,Apparel,Trailhead Rain Jacket,7,118.0,826.0,413.0,413.0
+ORD-00814,2025-08-29,Northstar Depot,West,Furniture,Harbor Standing Desk,15,549.0,8235.0,4776.3,3458.7
+ORD-00815,2025-08-29,Keystone Works,East,Electronics,Orbit Smart Plug,8,24.99,199.92,81.97,117.95
+ORD-00816,2025-08-31,Thistle Commons,South,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00817,2025-08-31,Bluebird Outfitters,North,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00818,2025-09-01,Ironwood Hardware,East,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00819,2025-09-02,Cedar Point Retail,West,Apparel,Meadow Canvas Tote,14,34.0,476.0,223.72,252.28
+ORD-00820,2025-09-02,Thistle Commons,South,Office Supplies,Quill Notebook Pack,20,12.75,255.0,112.2,142.8
+ORD-00821,2025-09-02,Aster Field Supply,East,Furniture,Cedar Bookshelf,5,139.0,695.0,361.4,333.6
+ORD-00822,2025-09-02,Meadowlark Mercantile,Central,Electronics,Nova Tablet 10,19,329.0,6251.0,3875.62,2375.38
+ORD-00823,2025-09-03,Quarry Hill Traders,East,Furniture,Cedar Bookshelf,13,139.0,1807.0,939.64,867.36
+ORD-00824,2025-09-03,Meadowlark Mercantile,South,Apparel,Trailhead Rain Jacket,5,118.0,590.0,295.0,295.0
+ORD-00825,2025-09-03,Pinecrest Supply,East,Furniture,Lumen Task Chair,16,219.0,3504.0,1927.2,1576.8
+ORD-00826,2025-09-03,Riverbend Provisions,South,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00827,2025-09-03,Harbor Lane Ltd,North,Electronics,Nova Tablet 10,11,329.0,3619.0,2243.78,1375.22
+ORD-00828,2025-09-04,Keystone Works,South,Furniture,Cedar Bookshelf,19,139.0,2641.0,1373.32,1267.68
+ORD-00829,2025-09-04,Keystone Works,West,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00830,2025-09-06,Pinecrest Supply,East,Office Supplies,Ironclad Binder Set,20,16.2,324.0,149.04,174.96
+ORD-00831,2025-09-08,Foxglove Trading,Central,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00832,2025-09-08,Quarry Hill Traders,West,Electronics,Orbit Smart Plug,7,24.99,174.93,71.72,103.21
+ORD-00833,2025-09-08,Quarry Hill Traders,East,Electronics,Orbit Smart Plug,14,24.99,349.86,143.44,206.42
+ORD-00834,2025-09-09,Harbor Lane Ltd,West,Office Supplies,Ironclad Binder Set,18,16.2,291.6,134.14,157.46
+ORD-00835,2025-09-09,Driftwood Goods,East,Furniture,Lumen Task Chair,19,219.0,4161.0,2288.55,1872.45
+ORD-00836,2025-09-09,Granite Peak Stores,West,Furniture,Lumen Task Chair,11,219.0,2409.0,1324.95,1084.05
+ORD-00837,2025-09-10,Thistle Commons,East,Electronics,Nova Tablet 10,3,329.0,987.0,611.94,375.06
+ORD-00838,2025-09-11,Northstar Depot,North,Office Supplies,Summit Gel Pens,17,8.4,142.8,55.69,87.11
+ORD-00839,2025-09-11,Keystone Works,Central,Electronics,Orbit Smart Plug,20,24.99,499.8,204.92,294.88
+ORD-00840,2025-09-11,Thistle Commons,Central,Electronics,Pulse Wireless Headset,11,89.5,984.5,472.56,511.94
+ORD-00841,2025-09-11,Cedar Point Retail,South,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00842,2025-09-12,Keystone Works,Central,Office Supplies,Quill Notebook Pack,20,12.75,255.0,112.2,142.8
+ORD-00843,2025-09-13,Quarry Hill Traders,South,Furniture,Harbor Standing Desk,17,549.0,9333.0,5413.14,3919.86
+ORD-00844,2025-09-14,Evergreen Market Co,North,Electronics,Pulse Wireless Headset,11,89.5,984.5,472.56,511.94
+ORD-00845,2025-09-15,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00846,2025-09-15,Juniper & Vale,East,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00847,2025-09-15,Harbor Lane Ltd,East,Office Supplies,Quill Notebook Pack,14,12.75,178.5,78.54,99.96
+ORD-00848,2025-09-16,Meadowlark Mercantile,Central,Electronics,Orbit Smart Plug,3,24.99,74.97,30.74,44.23
+ORD-00849,2025-09-16,Harbor Lane Ltd,North,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00850,2025-09-20,Riverbend Provisions,North,Office Supplies,Ironclad Binder Set,20,16.2,324.0,149.04,174.96
+ORD-00851,2025-09-21,Riverbend Provisions,North,Electronics,Orbit Smart Plug,10,24.99,249.9,102.46,147.44
+ORD-00852,2025-09-21,Silverleaf Outfitters,North,Apparel,Meadow Canvas Tote,10,34.0,340.0,159.8,180.2
+ORD-00853,2025-09-21,Northstar Depot,West,Electronics,Pulse Wireless Headset,5,89.5,447.5,214.8,232.7
+ORD-00854,2025-09-22,Aster Field Supply,North,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00855,2025-09-24,Cedar Point Retail,South,Office Supplies,Ironclad Binder Set,2,16.2,32.4,14.9,17.5
+ORD-00856,2025-09-24,Driftwood Goods,East,Electronics,Pulse Wireless Headset,17,89.5,1521.5,730.32,791.18
+ORD-00857,2025-09-25,Thistle Commons,West,Office Supplies,Quill Notebook Pack,5,12.75,63.75,28.05,35.7
+ORD-00858,2025-09-26,Bluebird Outfitters,East,Furniture,Cedar Bookshelf,15,139.0,2085.0,1084.2,1000.8
+ORD-00859,2025-09-26,Thistle Commons,South,Electronics,Nova Tablet 10,20,329.0,6580.0,4079.6,2500.4
+ORD-00860,2025-09-27,Ironwood Hardware,South,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00861,2025-09-27,Meadowlark Mercantile,East,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00862,2025-09-27,Orchid Bay Imports,South,Furniture,Lumen Task Chair,7,219.0,1533.0,843.15,689.85
+ORD-00863,2025-09-28,Silverleaf Outfitters,North,Electronics,Nova Tablet 10,15,329.0,4935.0,3059.7,1875.3
+ORD-00864,2025-09-28,Harbor Lane Ltd,North,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00865,2025-09-29,Riverbend Provisions,North,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00866,2025-09-30,Keystone Works,North,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00867,2025-09-30,Meadowlark Mercantile,Central,Apparel,Meadow Canvas Tote,17,34.0,578.0,271.66,306.34
+ORD-00868,2025-10-01,Silverleaf Outfitters,Central,Electronics,Orbit Smart Plug,9,24.99,224.91,92.21,132.7
+ORD-00869,2025-10-01,Juniper & Vale,East,Furniture,Harbor Standing Desk,7,549.0,3843.0,2228.94,1614.06
+ORD-00870,2025-10-02,Orchid Bay Imports,North,Apparel,Trailhead Rain Jacket,16,118.0,1888.0,944.0,944.0
+ORD-00871,2025-10-03,Northstar Depot,Central,Apparel,Trailhead Rain Jacket,6,118.0,708.0,354.0,354.0
+ORD-00872,2025-10-03,Orchid Bay Imports,North,Electronics,Nova Tablet 10,4,329.0,1316.0,815.92,500.08
+ORD-00873,2025-10-03,Cedar Point Retail,South,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00874,2025-10-04,Bluebird Outfitters,East,Apparel,Meadow Canvas Tote,4,34.0,136.0,63.92,72.08
+ORD-00875,2025-10-05,Quarry Hill Traders,West,Office Supplies,Ironclad Binder Set,10,16.2,162.0,74.52,87.48
+ORD-00876,2025-10-08,Juniper & Vale,East,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00877,2025-10-09,Ironwood Hardware,West,Electronics,Orbit Smart Plug,19,24.99,474.81,194.67,280.14
+ORD-00878,2025-10-10,Juniper & Vale,Central,Furniture,Cedar Bookshelf,12,139.0,1668.0,867.36,800.64
+ORD-00879,2025-10-12,Driftwood Goods,North,Office Supplies,Ironclad Binder Set,13,16.2,210.6,96.88,113.72
+ORD-00880,2025-10-13,Aster Field Supply,East,Office Supplies,Ironclad Binder Set,12,16.2,194.4,89.42,104.98
+ORD-00881,2025-10-14,Ironwood Hardware,South,Furniture,Cedar Bookshelf,5,139.0,695.0,361.4,333.6
+ORD-00882,2025-10-15,Ironwood Hardware,West,Furniture,Harbor Standing Desk,15,549.0,8235.0,4776.3,3458.7
+ORD-00883,2025-10-15,Lumen Street Shop,North,Apparel,Trailhead Rain Jacket,13,118.0,1534.0,767.0,767.0
+ORD-00884,2025-10-16,Silverleaf Outfitters,North,Apparel,Trailhead Rain Jacket,8,118.0,944.0,472.0,472.0
+ORD-00885,2025-10-17,Silverleaf Outfitters,South,Electronics,Orbit Smart Plug,18,24.99,449.82,184.43,265.39
+ORD-00886,2025-10-18,Riverbend Provisions,Central,Furniture,Lumen Task Chair,15,219.0,3285.0,1806.75,1478.25
+ORD-00887,2025-10-18,Thistle Commons,North,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00888,2025-10-20,Thistle Commons,East,Office Supplies,Summit Gel Pens,19,8.4,159.6,62.24,97.36
+ORD-00889,2025-10-20,Keystone Works,South,Office Supplies,Ironclad Binder Set,13,16.2,210.6,96.88,113.72
+ORD-00890,2025-10-20,Foxglove Trading,West,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00891,2025-10-20,Foxglove Trading,Central,Electronics,Nova Tablet 10,1,329.0,329.0,203.98,125.02
+ORD-00892,2025-10-22,Evergreen Market Co,South,Furniture,Cedar Bookshelf,12,139.0,1668.0,867.36,800.64
+ORD-00893,2025-10-22,Keystone Works,Central,Office Supplies,Summit Gel Pens,14,8.4,117.6,45.86,71.74
+ORD-00894,2025-10-22,Riverbend Provisions,North,Office Supplies,Ironclad Binder Set,15,16.2,243.0,111.78,131.22
+ORD-00895,2025-10-23,Bluebird Outfitters,North,Furniture,Cedar Bookshelf,10,139.0,1390.0,722.8,667.2
+ORD-00896,2025-10-23,Bluebird Outfitters,South,Office Supplies,Quill Notebook Pack,10,12.75,127.5,56.1,71.4
+ORD-00897,2025-10-23,Quarry Hill Traders,South,Furniture,Harbor Standing Desk,14,549.0,7686.0,4457.88,3228.12
+ORD-00898,2025-10-24,Cedar Point Retail,West,Furniture,Harbor Standing Desk,11,549.0,6039.0,3502.62,2536.38
+ORD-00899,2025-10-24,Harbor Lane Ltd,South,Furniture,Harbor Standing Desk,8,549.0,4392.0,2547.36,1844.64
+ORD-00900,2025-10-24,Foxglove Trading,Central,Office Supplies,Summit Gel Pens,5,8.4,42.0,16.38,25.62
+ORD-00901,2025-10-25,Evergreen Market Co,West,Office Supplies,Summit Gel Pens,4,8.4,33.6,13.1,20.5
+ORD-00902,2025-10-26,Lumen Street Shop,East,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00903,2025-10-26,Keystone Works,South,Apparel,Meadow Canvas Tote,16,34.0,544.0,255.68,288.32
+ORD-00904,2025-10-27,Riverbend Provisions,West,Office Supplies,Ironclad Binder Set,7,16.2,113.4,52.16,61.24
+ORD-00905,2025-10-29,Riverbend Provisions,North,Electronics,Pulse Wireless Headset,2,89.5,179.0,85.92,93.08
+ORD-00906,2025-10-29,Granite Peak Stores,East,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00907,2025-10-30,Pinecrest Supply,West,Office Supplies,Ironclad Binder Set,17,16.2,275.4,126.68,148.72
+ORD-00908,2025-10-31,Bluebird Outfitters,North,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00909,2025-10-31,Aster Field Supply,North,Electronics,Pulse Wireless Headset,16,89.5,1432.0,687.36,744.64
+ORD-00910,2025-11-01,Keystone Works,East,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00911,2025-11-01,Pinecrest Supply,Central,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00912,2025-11-01,Cedar Point Retail,South,Apparel,Meadow Canvas Tote,11,34.0,374.0,175.78,198.22
+ORD-00913,2025-11-01,Keystone Works,North,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86
+ORD-00914,2025-11-02,Cedar Point Retail,South,Apparel,Trailhead Rain Jacket,5,118.0,590.0,295.0,295.0
+ORD-00915,2025-11-02,Silverleaf Outfitters,Central,Office Supplies,Summit Gel Pens,9,8.4,75.6,29.48,46.12
+ORD-00916,2025-11-04,Meadowlark Mercantile,North,Electronics,Orbit Smart Plug,19,24.99,474.81,194.67,280.14
+ORD-00917,2025-11-05,Silverleaf Outfitters,Central,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00918,2025-11-06,Pinecrest Supply,South,Apparel,Trailhead Rain Jacket,19,118.0,2242.0,1121.0,1121.0
+ORD-00919,2025-11-06,Juniper & Vale,Central,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00920,2025-11-07,Quarry Hill Traders,South,Furniture,Lumen Task Chair,5,219.0,1095.0,602.25,492.75
+ORD-00921,2025-11-07,Keystone Works,South,Apparel,Trailhead Rain Jacket,13,118.0,1534.0,767.0,767.0
+ORD-00922,2025-11-08,Thistle Commons,West,Electronics,Pulse Wireless Headset,10,89.5,895.0,429.6,465.4
+ORD-00923,2025-11-08,Harbor Lane Ltd,West,Electronics,Pulse Wireless Headset,14,89.5,1253.0,601.44,651.56
+ORD-00924,2025-11-08,Juniper & Vale,West,Apparel,Meadow Canvas Tote,20,34.0,680.0,319.6,360.4
+ORD-00925,2025-11-09,Evergreen Market Co,South,Electronics,Nova Tablet 10,14,329.0,4606.0,2855.72,1750.28
+ORD-00926,2025-11-09,Quarry Hill Traders,East,Office Supplies,Quill Notebook Pack,4,12.75,51.0,22.44,28.56
+ORD-00927,2025-11-11,Cedar Point Retail,Central,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00928,2025-11-11,Foxglove Trading,North,Electronics,Pulse Wireless Headset,12,89.5,1074.0,515.52,558.48
+ORD-00929,2025-11-12,Northstar Depot,North,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00930,2025-11-13,Foxglove Trading,North,Electronics,Nova Tablet 10,10,329.0,3290.0,2039.8,1250.2
+ORD-00931,2025-11-14,Quarry Hill Traders,Central,Electronics,Orbit Smart Plug,15,24.99,374.85,153.69,221.16
+ORD-00932,2025-11-15,Meadowlark Mercantile,South,Office Supplies,Quill Notebook Pack,11,12.75,140.25,61.71,78.54
+ORD-00933,2025-11-16,Driftwood Goods,South,Electronics,Pulse Wireless Headset,13,89.5,1163.5,558.48,605.02
+ORD-00934,2025-11-20,Driftwood Goods,West,Furniture,Cedar Bookshelf,11,139.0,1529.0,795.08,733.92
+ORD-00935,2025-11-20,Thistle Commons,Central,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00936,2025-11-21,Granite Peak Stores,South,Furniture,Lumen Task Chair,19,219.0,4161.0,2288.55,1872.45
+ORD-00937,2025-11-22,Riverbend Provisions,South,Electronics,Pulse Wireless Headset,20,89.5,1790.0,859.2,930.8
+ORD-00938,2025-11-23,Meadowlark Mercantile,Central,Electronics,Orbit Smart Plug,8,24.99,199.92,81.97,117.95
+ORD-00939,2025-11-24,Foxglove Trading,Central,Office Supplies,Quill Notebook Pack,13,12.75,165.75,72.93,92.82
+ORD-00940,2025-11-25,Silverleaf Outfitters,West,Electronics,Pulse Wireless Headset,10,89.5,895.0,429.6,465.4
+ORD-00941,2025-11-26,Silverleaf Outfitters,Central,Office Supplies,Quill Notebook Pack,15,12.75,191.25,84.15,107.1
+ORD-00942,2025-11-27,Driftwood Goods,Central,Office Supplies,Ironclad Binder Set,1,16.2,16.2,7.45,8.75
+ORD-00943,2025-11-27,Quarry Hill Traders,East,Office Supplies,Summit Gel Pens,15,8.4,126.0,49.14,76.86
+ORD-00944,2025-11-27,Silverleaf Outfitters,West,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00945,2025-11-27,Orchid Bay Imports,North,Furniture,Harbor Standing Desk,17,549.0,9333.0,5413.14,3919.86
+ORD-00946,2025-12-02,Northstar Depot,North,Apparel,Meadow Canvas Tote,7,34.0,238.0,111.86,126.14
+ORD-00947,2025-12-03,Bluebird Outfitters,Central,Electronics,Nova Tablet 10,19,329.0,6251.0,3875.62,2375.38
+ORD-00948,2025-12-03,Lumen Street Shop,Central,Furniture,Cedar Bookshelf,4,139.0,556.0,289.12,266.88
+ORD-00949,2025-12-03,Juniper & Vale,Central,Electronics,Pulse Wireless Headset,6,89.5,537.0,257.76,279.24
+ORD-00950,2025-12-03,Cedar Point Retail,Central,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00951,2025-12-04,Pinecrest Supply,Central,Office Supplies,Quill Notebook Pack,18,12.75,229.5,100.98,128.52
+ORD-00952,2025-12-04,Evergreen Market Co,East,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00953,2025-12-05,Aster Field Supply,Central,Apparel,Trailhead Rain Jacket,10,118.0,1180.0,590.0,590.0
+ORD-00954,2025-12-05,Pinecrest Supply,East,Office Supplies,Summit Gel Pens,7,8.4,58.8,22.93,35.87
+ORD-00955,2025-12-06,Juniper & Vale,West,Electronics,Pulse Wireless Headset,15,89.5,1342.5,644.4,698.1
+ORD-00956,2025-12-06,Evergreen Market Co,East,Office Supplies,Quill Notebook Pack,7,12.75,89.25,39.27,49.98
+ORD-00957,2025-12-07,Ironwood Hardware,West,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00958,2025-12-07,Orchid Bay Imports,East,Office Supplies,Quill Notebook Pack,6,12.75,76.5,33.66,42.84
+ORD-00959,2025-12-07,Pinecrest Supply,West,Furniture,Lumen Task Chair,13,219.0,2847.0,1565.85,1281.15
+ORD-00960,2025-12-09,Northstar Depot,Central,Office Supplies,Ironclad Binder Set,17,16.2,275.4,126.68,148.72
+ORD-00961,2025-12-10,Meadowlark Mercantile,North,Furniture,Cedar Bookshelf,20,139.0,2780.0,1445.6,1334.4
+ORD-00962,2025-12-10,Thistle Commons,South,Electronics,Orbit Smart Plug,6,24.99,149.94,61.48,88.46
+ORD-00963,2025-12-10,Harbor Lane Ltd,North,Furniture,Lumen Task Chair,12,219.0,2628.0,1445.4,1182.6
+ORD-00964,2025-12-10,Cedar Point Retail,West,Office Supplies,Summit Gel Pens,10,8.4,84.0,32.76,51.24
+ORD-00965,2025-12-11,Pinecrest Supply,East,Furniture,Cedar Bookshelf,14,139.0,1946.0,1011.92,934.08
+ORD-00966,2025-12-11,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,18,34.0,612.0,287.64,324.36
+ORD-00967,2025-12-12,Lumen Street Shop,West,Office Supplies,Ironclad Binder Set,9,16.2,145.8,67.07,78.73
+ORD-00968,2025-12-14,Riverbend Provisions,West,Furniture,Lumen Task Chair,14,219.0,3066.0,1686.3,1379.7
+ORD-00969,2025-12-15,Northstar Depot,South,Electronics,Nova Tablet 10,17,329.0,5593.0,3467.66,2125.34
+ORD-00970,2025-12-17,Harbor Lane Ltd,West,Office Supplies,Quill Notebook Pack,10,12.75,127.5,56.1,71.4
+ORD-00971,2025-12-18,Juniper & Vale,West,Apparel,Meadow Canvas Tote,15,34.0,510.0,239.7,270.3
+ORD-00972,2025-12-18,Driftwood Goods,South,Electronics,Nova Tablet 10,19,329.0,6251.0,3875.62,2375.38
+ORD-00973,2025-12-18,Cedar Point Retail,Central,Office Supplies,Quill Notebook Pack,12,12.75,153.0,67.32,85.68
+ORD-00974,2025-12-18,Lumen Street Shop,West,Office Supplies,Ironclad Binder Set,14,16.2,226.8,104.33,122.47
+ORD-00975,2025-12-18,Evergreen Market Co,West,Apparel,Trailhead Rain Jacket,20,118.0,2360.0,1180.0,1180.0
+ORD-00976,2025-12-18,Cedar Point Retail,East,Apparel,Trailhead Rain Jacket,2,118.0,236.0,118.0,118.0
+ORD-00977,2025-12-19,Riverbend Provisions,Central,Electronics,Nova Tablet 10,12,329.0,3948.0,2447.76,1500.24
+ORD-00978,2025-12-19,Evergreen Market Co,South,Furniture,Lumen Task Chair,5,219.0,1095.0,602.25,492.75
+ORD-00979,2025-12-19,Aster Field Supply,South,Electronics,Nova Tablet 10,5,329.0,1645.0,1019.9,625.1
+ORD-00980,2025-12-19,Silverleaf Outfitters,West,Electronics,Orbit Smart Plug,1,24.99,24.99,10.25,14.74
+ORD-00981,2025-12-19,Driftwood Goods,North,Office Supplies,Ironclad Binder Set,12,16.2,194.4,89.42,104.98
+ORD-00982,2025-12-20,Foxglove Trading,North,Electronics,Nova Tablet 10,1,329.0,329.0,203.98,125.02
+ORD-00983,2025-12-20,Northstar Depot,North,Furniture,Harbor Standing Desk,18,549.0,9882.0,5731.56,4150.44
+ORD-00984,2025-12-21,Juniper & Vale,North,Office Supplies,Quill Notebook Pack,17,12.75,216.75,95.37,121.38
+ORD-00985,2025-12-21,Granite Peak Stores,West,Furniture,Harbor Standing Desk,20,549.0,10980.0,6368.4,4611.6
+ORD-00986,2025-12-21,Driftwood Goods,North,Apparel,Meadow Canvas Tote,3,34.0,102.0,47.94,54.06
+ORD-00987,2025-12-21,Lumen Street Shop,Central,Apparel,Trailhead Rain Jacket,1,118.0,118.0,59.0,59.0
+ORD-00988,2025-12-22,Cedar Point Retail,North,Apparel,Trailhead Rain Jacket,7,118.0,826.0,413.0,413.0
+ORD-00989,2025-12-23,Northstar Depot,Central,Office Supplies,Summit Gel Pens,18,8.4,151.2,58.97,92.23
+ORD-00990,2025-12-23,Ironwood Hardware,West,Furniture,Lumen Task Chair,17,219.0,3723.0,2047.65,1675.35
+ORD-00991,2025-12-23,Evergreen Market Co,Central,Office Supplies,Summit Gel Pens,2,8.4,16.8,6.55,10.25
+ORD-00992,2025-12-24,Granite Peak Stores,North,Office Supplies,Quill Notebook Pack,5,12.75,63.75,28.05,35.7
+ORD-00993,2025-12-24,Juniper & Vale,West,Furniture,Harbor Standing Desk,10,549.0,5490.0,3184.2,2305.8
+ORD-00994,2025-12-25,Evergreen Market Co,West,Furniture,Harbor Standing Desk,10,549.0,5490.0,3184.2,2305.8
+ORD-00995,2025-12-26,Cedar Point Retail,East,Electronics,Orbit Smart Plug,20,24.99,499.8,204.92,294.88
+ORD-00996,2025-12-27,Cedar Point Retail,Central,Apparel,Meadow Canvas Tote,12,34.0,408.0,191.76,216.24
+ORD-00997,2025-12-28,Foxglove Trading,Central,Apparel,Meadow Canvas Tote,5,34.0,170.0,79.9,90.1
+ORD-00998,2025-12-28,Driftwood Goods,East,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-00999,2025-12-29,Riverbend Provisions,South,Office Supplies,Ironclad Binder Set,11,16.2,178.2,81.97,96.23
+ORD-01000,2025-12-30,Silverleaf Outfitters,North,Electronics,Pulse Wireless Headset,9,89.5,805.5,386.64,418.86

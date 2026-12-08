@@ -1,0 +1,28 @@
+# VCS and tooling
+.git
+.github
+.gitignore
+.dockerignore
+Dockerfile
+**/__pycache__
+**/*.py[cod]
+.pytest_cache
+.ruff_cache
+.venv
+
+# Secrets and local environment: never copy into the image
+.env
+.env.*
+!.env.example
+
+# Local data and uploads
+data/uploads
+*.duckdb
+*.xlsx
+*.csv
+!data/samples/sample_sales.csv
+
+# Tests and scripts are not needed at runtime
+tests
+scripts
+AGENTS.md
