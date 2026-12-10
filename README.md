@@ -6,6 +6,8 @@ No installation or API credentials required.
 
 Upload a CSV or XLSX dataset, ask a business question in plain English, and get a validated, read-only SQL query, an interactive chart, and a short business interpretation grounded in the returned numbers.
 
+An independent, AI-assisted portfolio project. It is not a production enterprise deployment.
+
 **Release v1.0.0.** The default mode is offline mock mode. Mock mode is verified by automated tests. The live OpenAI integration is implemented. (see [Status](#status-and-verification)).
 
 ## Business problem and solution
